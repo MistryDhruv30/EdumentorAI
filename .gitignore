@@ -1,0 +1,17 @@
+# Local AI / agent files
+.ai_local/
+.agent/
+.antigravity/
+.cursor/
+.claude/
+
+# Standard Python / OS noise
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.DS_Store
+Thumbs.db
