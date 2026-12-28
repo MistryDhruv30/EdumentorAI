@@ -63,6 +63,7 @@ EdumentorAI/
 ├── src/                     # Core data pipeline, ML, analytics, mentor NLP & PDF modules
 ├── tests/                   # Automated pytest verification suite
 ├── views/                   # Role-gated Streamlit UI views
+├── app.py                   # Streamlit web application entry point
 ├── requirements.txt         # Minimal open-source Python dependencies
 └── README.md                # Project documentation and attribution
 ```
@@ -72,4 +73,4 @@ EdumentorAI/
 ## Dataset Attribution
 
 > Dataset: Student Performance by Paulo Cortez (2008), UCI Machine Learning Repository (https://doi.org/10.24432/C5TG7T), licensed under Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
-> Modifications: Sensitive personal/demographic attributes were removed; period grades (G1, G2, G3) were scaled from 0-20 to 0-100%; attendance_pct, engineered learning metrics, and academic risk tiers were derived for educational analytics.
+> Modifications: Sensitive personal/demographic attributes were removed; the UCI Portuguese language cohort (student-por.csv) was labeled as "Language (Portuguese)" for interface clarity; period grades (G1, G2, G3) were scaled from 0-20 to 0-100%; attendance_pct, engineered learning metrics, and academic risk tiers were derived for educational analytics.

@@ -1,0 +1,1045 @@
+student_id,course,period1_score,period2_score,absences,study_hours_band,prior_backlogs,school_support,family_support,paid_tutoring,extracurricular_activities,higher_edu_goal,internet_access,commute_time_band,freetime_rating,final_score,risk_tier
+STU-1001,Mathematics,25.0,30.0,6,2,0,1,0,0,0,1,0,2,3,30.0,High Risk
+STU-1002,Mathematics,25.0,25.0,4,2,0,0,1,0,0,1,1,1,3,30.0,High Risk
+STU-1003,Mathematics,35.0,40.0,10,2,3,1,0,1,0,1,1,1,3,50.0,Moderate Support
+STU-1004,Mathematics,75.0,70.0,2,3,0,0,1,1,1,1,1,1,2,75.0,On Track
+STU-1005,Mathematics,30.0,50.0,4,2,0,0,1,1,0,1,0,1,3,50.0,Moderate Support
+STU-1006,Mathematics,75.0,75.0,10,2,0,0,1,1,1,1,1,1,4,75.0,On Track
+STU-1007,Mathematics,60.0,60.0,0,2,0,0,0,0,0,1,1,1,4,55.0,Moderate Support
+STU-1008,Mathematics,30.0,25.0,6,2,0,1,1,0,0,1,0,2,1,30.0,High Risk
+STU-1009,Mathematics,80.0,90.0,0,2,0,0,1,1,0,1,1,1,2,95.0,On Track
+STU-1010,Mathematics,70.0,75.0,0,2,0,0,1,1,1,1,1,1,5,75.0,On Track
+STU-1011,Mathematics,50.0,40.0,0,2,0,0,1,1,0,1,1,1,3,45.0,High Risk
+STU-1012,Mathematics,50.0,60.0,4,3,0,0,1,0,1,1,1,3,2,60.0,Moderate Support
+STU-1013,Mathematics,70.0,70.0,2,1,0,0,1,1,1,1,1,1,3,70.0,On Track
+STU-1014,Mathematics,50.0,50.0,2,2,0,0,1,1,0,1,1,2,4,55.0,Moderate Support
+STU-1015,Mathematics,70.0,80.0,0,3,0,0,1,0,0,1,1,1,5,80.0,On Track
+STU-1016,Mathematics,70.0,70.0,4,1,0,0,1,0,0,1,1,1,4,70.0,On Track
+STU-1017,Mathematics,65.0,70.0,6,3,0,0,1,1,1,1,1,1,2,70.0,On Track
+STU-1018,Mathematics,40.0,50.0,4,2,0,1,1,0,1,1,0,3,3,50.0,Moderate Support
+STU-1019,Mathematics,30.0,25.0,16,1,3,0,1,0,1,1,1,1,5,25.0,High Risk
+STU-1020,Mathematics,40.0,50.0,4,1,0,0,0,1,1,1,1,1,1,50.0,Moderate Support
+STU-1021,Mathematics,65.0,70.0,0,2,0,0,0,0,0,1,1,1,4,75.0,On Track
+STU-1022,Mathematics,60.0,75.0,0,1,0,0,1,1,0,1,1,1,4,75.0,On Track
+STU-1023,Mathematics,75.0,75.0,2,2,0,0,0,0,1,1,1,1,5,80.0,On Track
+STU-1024,Mathematics,65.0,65.0,0,2,0,0,1,0,1,1,1,2,4,60.0,Moderate Support
+STU-1025,Mathematics,50.0,45.0,2,3,0,1,1,1,1,1,1,1,3,40.0,High Risk
+STU-1026,Mathematics,30.0,45.0,14,1,2,0,1,1,0,1,1,1,2,40.0,High Risk
+STU-1027,Mathematics,60.0,60.0,2,1,0,0,1,1,0,1,1,1,2,55.0,Moderate Support
+STU-1028,Mathematics,75.0,80.0,4,1,0,0,0,1,0,1,1,1,2,75.0,On Track
+STU-1029,Mathematics,55.0,55.0,4,2,0,1,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1030,Mathematics,50.0,60.0,16,2,0,0,1,1,1,1,1,1,4,55.0,Moderate Support
+STU-1031,Mathematics,45.0,55.0,0,2,0,0,1,1,0,1,1,1,4,60.0,Moderate Support
+STU-1032,Mathematics,85.0,80.0,0,2,0,0,1,0,1,1,1,2,3,85.0,On Track
+STU-1033,Mathematics,85.0,80.0,0,2,0,0,1,0,1,1,1,1,5,80.0,On Track
+STU-1034,Mathematics,40.0,50.0,0,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1035,Mathematics,60.0,70.0,0,1,0,0,1,1,0,1,1,1,4,75.0,On Track
+STU-1036,Mathematics,40.0,35.0,0,1,0,0,1,0,1,1,0,2,5,30.0,High Risk
+STU-1037,Mathematics,75.0,80.0,2,3,0,0,1,0,1,1,1,1,4,90.0,On Track
+STU-1038,Mathematics,75.0,80.0,7,3,0,0,1,0,1,1,1,2,4,75.0,On Track
+STU-1039,Mathematics,60.0,60.0,2,3,0,1,1,1,1,1,1,1,3,55.0,Moderate Support
+STU-1040,Mathematics,70.0,65.0,8,1,0,1,1,1,1,1,0,1,3,65.0,Moderate Support
+STU-1041,Mathematics,35.0,50.0,25,2,1,0,1,0,1,1,1,2,3,55.0,Moderate Support
+STU-1042,Mathematics,60.0,60.0,8,1,0,0,1,0,0,1,1,1,4,60.0,Moderate Support
+STU-1043,Mathematics,95.0,90.0,2,2,0,0,1,0,1,1,1,1,3,90.0,On Track
+STU-1044,Mathematics,40.0,40.0,0,1,0,1,1,0,0,1,1,1,4,55.0,Moderate Support
+STU-1045,Mathematics,50.0,50.0,14,2,1,1,0,0,1,1,1,2,3,45.0,High Risk
+STU-1046,Mathematics,40.0,40.0,8,2,0,1,1,1,1,1,1,1,2,30.0,High Risk
+STU-1047,Mathematics,55.0,60.0,12,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1048,Mathematics,95.0,95.0,4,4,0,0,0,0,1,1,1,1,2,100.0,On Track
+STU-1049,Mathematics,75.0,75.0,2,2,0,0,1,1,0,1,0,1,3,70.0,On Track
+STU-1050,Mathematics,35.0,35.0,2,2,1,1,1,0,1,1,1,1,4,35.0,High Risk
+STU-1051,Mathematics,60.0,65.0,2,2,0,0,1,1,0,1,1,3,3,65.0,Moderate Support
+STU-1052,Mathematics,55.0,65.0,2,2,0,0,1,1,0,1,1,1,3,65.0,Moderate Support
+STU-1053,Mathematics,55.0,55.0,6,1,1,0,0,0,0,1,0,2,5,50.0,Moderate Support
+STU-1054,Mathematics,40.0,50.0,0,1,0,1,1,1,0,1,1,1,3,55.0,Moderate Support
+STU-1055,Mathematics,50.0,65.0,6,1,0,0,0,1,0,1,1,1,3,65.0,Moderate Support
+STU-1056,Mathematics,40.0,45.0,8,2,0,0,0,1,1,1,1,1,3,50.0,Moderate Support
+STU-1057,Mathematics,70.0,75.0,0,2,0,0,1,1,1,1,1,1,3,75.0,On Track
+STU-1058,Mathematics,70.0,75.0,4,2,0,0,1,0,1,1,0,1,2,75.0,On Track
+STU-1059,Mathematics,45.0,50.0,2,2,0,1,1,0,1,1,1,1,3,45.0,High Risk
+STU-1060,Mathematics,75.0,80.0,2,2,0,0,1,0,0,1,1,1,2,80.0,On Track
+STU-1061,Mathematics,50.0,55.0,6,2,0,0,1,0,1,1,0,1,4,55.0,Moderate Support
+STU-1062,Mathematics,50.0,40.0,6,1,0,1,1,0,1,1,1,4,5,55.0,Moderate Support
+STU-1063,Mathematics,40.0,50.0,4,2,0,1,0,0,1,1,1,1,4,45.0,High Risk
+STU-1064,Mathematics,50.0,45.0,2,3,0,1,1,1,1,1,1,1,4,45.0,High Risk
+STU-1065,Mathematics,50.0,50.0,0,2,0,1,0,0,1,1,1,1,4,50.0,Moderate Support
+STU-1066,Mathematics,80.0,75.0,2,2,0,0,1,0,1,1,1,3,4,75.0,On Track
+STU-1067,Mathematics,65.0,65.0,4,4,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1068,Mathematics,35.0,35.0,4,4,0,1,1,1,0,1,1,1,3,30.0,High Risk
+STU-1069,Mathematics,40.0,45.0,2,2,0,1,1,1,0,1,1,2,1,40.0,High Risk
+STU-1070,Mathematics,80.0,80.0,12,4,0,0,1,0,0,1,1,2,4,80.0,On Track
+STU-1071,Mathematics,65.0,75.0,0,4,0,0,1,1,0,1,1,2,3,75.0,On Track
+STU-1072,Mathematics,50.0,50.0,0,4,0,0,0,0,0,1,1,1,3,50.0,Moderate Support
+STU-1073,Mathematics,40.0,30.0,2,2,2,1,1,0,0,1,1,1,3,25.0,High Risk
+STU-1074,Mathematics,60.0,60.0,2,1,0,0,0,0,1,1,0,1,3,70.0,On Track
+STU-1075,Mathematics,55.0,60.0,54,2,0,1,1,1,1,1,1,1,3,55.0,Moderate Support
+STU-1076,Mathematics,45.0,45.0,6,2,0,0,1,1,1,1,1,1,3,50.0,Moderate Support
+STU-1077,Mathematics,55.0,55.0,8,4,0,0,0,0,1,1,1,2,4,50.0,Moderate Support
+STU-1078,Mathematics,55.0,55.0,0,4,0,0,0,1,0,1,1,1,2,55.0,Moderate Support
+STU-1079,Mathematics,40.0,40.0,2,1,3,1,1,0,1,0,1,2,5,50.0,Moderate Support
+STU-1080,Mathematics,25.0,25.0,12,2,0,0,1,0,0,1,1,1,4,25.0,High Risk
+STU-1081,Mathematics,50.0,60.0,2,1,0,1,1,1,1,1,1,1,2,60.0,Moderate Support
+STU-1082,Mathematics,55.0,50.0,4,3,0,1,0,1,0,1,1,1,3,55.0,Moderate Support
+STU-1083,Mathematics,35.0,30.0,10,2,0,0,1,1,0,1,1,1,4,30.0,High Risk
+STU-1084,Mathematics,75.0,75.0,4,2,0,0,0,1,1,1,1,2,3,75.0,On Track
+STU-1085,Mathematics,45.0,50.0,2,2,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1086,Mathematics,35.0,45.0,6,2,2,0,0,1,0,1,1,2,4,40.0,High Risk
+STU-1087,Mathematics,40.0,35.0,4,2,0,0,1,0,0,1,0,1,3,30.0,High Risk
+STU-1088,Mathematics,65.0,70.0,4,3,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1089,Mathematics,55.0,50.0,12,2,1,0,0,1,1,1,1,2,4,50.0,Moderate Support
+STU-1090,Mathematics,40.0,30.0,18,2,0,0,1,0,0,1,0,1,1,35.0,High Risk
+STU-1091,Mathematics,35.0,35.0,0,3,0,0,1,1,0,1,1,1,3,40.0,High Risk
+STU-1092,Mathematics,80.0,85.0,4,1,0,0,0,1,1,1,1,1,5,90.0,On Track
+STU-1093,Mathematics,35.0,30.0,4,2,0,1,1,0,0,1,0,1,3,30.0,High Risk
+STU-1094,Mathematics,55.0,50.0,0,2,0,0,1,1,1,1,1,2,3,50.0,Moderate Support
+STU-1095,Mathematics,55.0,65.0,6,4,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1096,Mathematics,35.0,50.0,2,4,1,1,1,1,1,1,1,2,1,50.0,Moderate Support
+STU-1097,Mathematics,55.0,75.0,2,1,0,1,1,0,1,1,1,2,3,75.0,On Track
+STU-1098,Mathematics,40.0,45.0,2,2,0,0,1,1,0,1,0,1,3,50.0,Moderate Support
+STU-1099,Mathematics,55.0,70.0,6,1,0,0,0,0,1,1,1,1,3,70.0,On Track
+STU-1100,Mathematics,35.0,45.0,0,3,0,1,1,1,0,1,1,1,3,40.0,High Risk
+STU-1101,Mathematics,35.0,35.0,14,1,0,1,1,1,1,1,1,1,5,25.0,High Risk
+STU-1102,Mathematics,80.0,85.0,0,3,0,0,1,0,1,1,1,1,4,85.0,On Track
+STU-1103,Mathematics,50.0,65.0,4,1,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1104,Mathematics,35.0,30.0,26,2,0,1,1,1,0,1,1,2,3,30.0,High Risk
+STU-1105,Mathematics,80.0,90.0,0,2,0,0,1,1,1,1,1,1,4,90.0,On Track
+STU-1106,Mathematics,50.0,55.0,10,4,0,1,0,0,0,1,0,1,3,55.0,Moderate Support
+STU-1107,Mathematics,35.0,40.0,8,4,0,1,1,1,0,1,1,1,1,40.0,High Risk
+STU-1108,Mathematics,80.0,90.0,2,3,0,0,1,0,1,1,1,1,3,90.0,On Track
+STU-1109,Mathematics,50.0,65.0,6,4,0,0,1,1,1,1,1,4,3,65.0,Moderate Support
+STU-1110,Mathematics,70.0,75.0,4,3,0,0,1,1,1,1,1,1,4,80.0,On Track
+STU-1111,Mathematics,90.0,95.0,6,1,0,0,0,0,1,1,1,1,5,95.0,On Track
+STU-1112,Mathematics,35.0,50.0,0,3,1,1,1,0,1,1,1,1,1,50.0,Moderate Support
+STU-1113,Mathematics,50.0,65.0,6,2,1,1,0,0,1,1,1,1,1,65.0,Moderate Support
+STU-1114,Mathematics,90.0,95.0,10,1,0,0,0,0,0,1,1,1,5,95.0,On Track
+STU-1115,Mathematics,45.0,45.0,8,2,0,0,0,0,1,1,1,1,4,45.0,High Risk
+STU-1116,Mathematics,75.0,75.0,2,2,0,0,1,0,1,1,1,1,4,80.0,On Track
+STU-1117,Mathematics,55.0,65.0,2,2,0,0,1,0,1,1,0,2,4,70.0,On Track
+STU-1118,Mathematics,65.0,70.0,0,1,0,0,0,0,1,1,1,2,4,65.0,Moderate Support
+STU-1119,Mathematics,45.0,35.0,20,2,1,0,1,0,1,1,1,3,2,40.0,High Risk
+STU-1120,Mathematics,70.0,65.0,6,1,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1121,Mathematics,80.0,75.0,2,2,0,0,0,0,0,1,1,1,2,75.0,On Track
+STU-1122,Mathematics,80.0,70.0,6,4,0,0,1,1,1,1,1,1,5,75.0,On Track
+STU-1123,Mathematics,65.0,65.0,2,2,0,0,1,1,1,1,1,2,2,65.0,Moderate Support
+STU-1124,Mathematics,70.0,55.0,18,1,0,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1125,Mathematics,40.0,35.0,0,2,0,0,0,1,0,1,1,1,4,40.0,High Risk
+STU-1126,Mathematics,65.0,65.0,0,1,0,1,0,0,0,1,1,1,5,60.0,Moderate Support
+STU-1127,Mathematics,35.0,50.0,0,2,0,1,0,0,1,1,1,1,3,55.0,Moderate Support
+STU-1128,Mathematics,35.0,40.0,2,2,3,0,1,0,0,0,0,1,4,45.0,High Risk
+STU-1129,Mathematics,35.0,20.0,0,1,2,0,1,0,1,1,1,1,3,0.0,High Risk
+STU-1130,Mathematics,90.0,90.0,8,1,0,0,0,1,1,1,1,1,5,90.0,On Track
+STU-1131,Mathematics,60.0,0.0,0,3,2,0,1,0,0,1,1,2,2,0.0,High Risk
+STU-1132,Mathematics,40.0,0.0,0,1,0,0,1,0,1,1,1,3,3,0.0,High Risk
+STU-1133,Mathematics,50.0,65.0,12,1,0,0,1,0,0,1,1,1,4,60.0,Moderate Support
+STU-1134,Mathematics,60.0,55.0,16,1,0,0,0,0,0,1,1,1,2,55.0,Moderate Support
+STU-1135,Mathematics,45.0,0.0,0,2,0,0,1,0,0,1,0,4,3,0.0,High Risk
+STU-1136,Mathematics,55.0,0.0,0,3,0,0,1,0,1,1,1,1,3,0.0,High Risk
+STU-1137,Mathematics,50.0,0.0,0,2,0,0,0,0,0,1,0,3,4,0.0,High Risk
+STU-1138,Mathematics,20.0,0.0,0,1,2,0,1,0,1,1,1,2,3,0.0,High Risk
+STU-1139,Mathematics,70.0,60.0,0,2,1,0,0,0,0,1,0,1,4,60.0,Moderate Support
+STU-1140,Mathematics,80.0,80.0,0,1,0,0,0,0,1,1,1,2,3,75.0,On Track
+STU-1141,Mathematics,35.0,45.0,0,4,0,1,1,0,0,1,1,2,2,0.0,High Risk
+STU-1142,Mathematics,45.0,45.0,8,1,2,0,1,0,1,1,1,2,3,45.0,High Risk
+STU-1143,Mathematics,45.0,55.0,2,3,0,0,1,1,1,1,1,1,2,55.0,Moderate Support
+STU-1144,Mathematics,70.0,70.0,2,1,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1145,Mathematics,25.0,0.0,0,1,3,0,1,0,0,1,1,1,4,0.0,High Risk
+STU-1146,Mathematics,40.0,55.0,0,2,0,0,1,1,0,1,1,1,4,55.0,Moderate Support
+STU-1147,Mathematics,30.0,35.0,0,2,3,0,1,0,0,1,1,1,3,0.0,High Risk
+STU-1148,Mathematics,50.0,55.0,2,2,0,0,1,1,0,1,1,1,3,55.0,Moderate Support
+STU-1149,Mathematics,35.0,30.0,0,1,0,0,1,0,0,0,1,1,3,0.0,High Risk
+STU-1150,Mathematics,40.0,45.0,0,1,3,0,0,0,0,1,1,4,5,50.0,Moderate Support
+STU-1151,Mathematics,30.0,25.0,0,1,3,0,0,0,0,0,1,1,3,0.0,High Risk
+STU-1152,Mathematics,60.0,65.0,6,1,1,0,0,0,1,1,0,1,4,70.0,On Track
+STU-1153,Mathematics,50.0,50.0,8,3,2,0,1,1,1,1,1,2,2,50.0,Moderate Support
+STU-1154,Mathematics,25.0,0.0,0,1,3,0,1,0,0,0,1,1,5,0.0,High Risk
+STU-1155,Mathematics,55.0,55.0,0,1,0,1,1,0,0,1,0,1,2,60.0,Moderate Support
+STU-1156,Mathematics,55.0,40.0,2,2,0,1,0,1,1,1,0,1,4,40.0,High Risk
+STU-1157,Mathematics,80.0,60.0,8,1,0,0,0,0,0,1,0,1,2,65.0,Moderate Support
+STU-1158,Mathematics,45.0,40.0,6,1,3,0,1,0,1,1,0,3,2,50.0,Moderate Support
+STU-1159,Mathematics,85.0,75.0,2,1,0,0,0,0,0,1,0,3,2,75.0,On Track
+STU-1160,Mathematics,50.0,60.0,4,2,1,0,1,1,0,1,1,1,5,60.0,Moderate Support
+STU-1161,Mathematics,35.0,30.0,0,1,2,0,0,0,1,0,1,2,3,0.0,High Risk
+STU-1162,Mathematics,25.0,45.0,6,2,2,1,1,0,0,1,1,2,4,35.0,High Risk
+STU-1163,Mathematics,35.0,0.0,0,1,1,0,0,0,1,1,0,2,4,0.0,High Risk
+STU-1164,Mathematics,50.0,50.0,2,1,0,0,0,0,0,0,1,1,3,50.0,Moderate Support
+STU-1165,Mathematics,25.0,40.0,0,2,3,0,0,0,1,0,0,4,3,35.0,High Risk
+STU-1166,Mathematics,60.0,55.0,16,1,1,0,1,0,1,0,0,2,5,60.0,Moderate Support
+STU-1167,Mathematics,50.0,50.0,4,2,0,0,0,0,0,0,1,1,3,50.0,Moderate Support
+STU-1168,Mathematics,70.0,75.0,0,2,0,0,0,1,0,1,1,1,2,80.0,On Track
+STU-1169,Mathematics,30.0,35.0,0,2,0,0,1,1,0,1,1,1,1,0.0,High Risk
+STU-1170,Mathematics,70.0,70.0,0,2,0,0,1,1,0,1,1,1,4,70.0,On Track
+STU-1171,Mathematics,30.0,25.0,0,1,2,0,1,0,1,1,1,3,4,0.0,High Risk
+STU-1172,Mathematics,65.0,75.0,2,2,0,0,1,1,1,1,1,2,3,80.0,On Track
+STU-1173,Mathematics,65.0,55.0,0,2,0,0,1,1,1,1,1,1,4,50.0,Moderate Support
+STU-1174,Mathematics,40.0,35.0,0,2,3,0,0,0,1,1,1,1,3,0.0,High Risk
+STU-1175,Mathematics,50.0,55.0,4,2,0,0,1,1,1,1,1,2,4,45.0,High Risk
+STU-1176,Mathematics,50.0,45.0,4,2,0,0,0,1,1,1,1,2,4,45.0,High Risk
+STU-1177,Mathematics,65.0,65.0,2,2,0,0,0,1,1,1,1,2,4,55.0,Moderate Support
+STU-1178,Mathematics,30.0,25.0,4,2,0,0,0,0,1,1,1,1,3,30.0,High Risk
+STU-1179,Mathematics,50.0,40.0,10,1,0,0,1,0,1,1,1,1,3,45.0,High Risk
+STU-1180,Mathematics,50.0,50.0,4,2,0,0,1,0,1,1,1,1,2,55.0,Moderate Support
+STU-1181,Mathematics,45.0,40.0,10,2,0,0,1,1,1,1,1,1,4,40.0,High Risk
+STU-1182,Mathematics,60.0,65.0,2,2,0,0,0,1,1,1,1,1,2,60.0,Moderate Support
+STU-1183,Mathematics,80.0,85.0,0,2,0,0,1,0,1,1,0,1,4,85.0,On Track
+STU-1184,Mathematics,45.0,45.0,56,2,0,0,1,0,1,1,1,1,3,40.0,High Risk
+STU-1185,Mathematics,60.0,65.0,14,2,0,0,1,1,0,1,1,1,2,60.0,Moderate Support
+STU-1186,Mathematics,60.0,60.0,12,2,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1187,Mathematics,55.0,60.0,2,1,0,0,1,1,1,1,1,1,3,55.0,Moderate Support
+STU-1188,Mathematics,75.0,75.0,0,2,0,0,0,1,1,1,1,1,2,75.0,On Track
+STU-1189,Mathematics,40.0,35.0,6,2,0,0,1,0,0,1,1,1,3,45.0,High Risk
+STU-1190,Mathematics,40.0,45.0,4,2,0,0,0,0,0,1,0,1,1,50.0,Moderate Support
+STU-1191,Mathematics,55.0,60.0,10,2,0,0,0,0,0,1,1,1,3,65.0,Moderate Support
+STU-1192,Mathematics,40.0,40.0,0,2,0,0,0,0,1,1,1,1,3,45.0,High Risk
+STU-1193,Mathematics,35.0,40.0,12,2,0,0,0,1,1,1,1,2,4,40.0,High Risk
+STU-1194,Mathematics,40.0,45.0,8,1,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1195,Mathematics,65.0,70.0,0,1,0,0,0,0,0,1,1,2,3,70.0,On Track
+STU-1196,Mathematics,70.0,75.0,0,2,0,0,0,0,1,1,1,1,3,75.0,On Track
+STU-1197,Mathematics,85.0,75.0,4,1,0,0,0,0,0,1,1,1,2,80.0,On Track
+STU-1198,Mathematics,45.0,45.0,8,1,0,0,1,1,1,1,1,3,3,50.0,Moderate Support
+STU-1199,Mathematics,90.0,90.0,24,1,1,0,1,0,0,1,1,2,2,90.0,On Track
+STU-1200,Mathematics,45.0,45.0,0,2,0,0,1,1,0,1,1,1,5,50.0,Moderate Support
+STU-1201,Mathematics,80.0,80.0,2,2,0,0,1,0,1,1,1,1,3,80.0,On Track
+STU-1202,Mathematics,40.0,50.0,6,2,0,1,1,1,1,1,0,1,4,50.0,Moderate Support
+STU-1203,Mathematics,45.0,45.0,4,2,0,0,1,1,0,1,0,1,4,50.0,Moderate Support
+STU-1204,Mathematics,35.0,30.0,18,1,0,0,1,0,0,1,1,1,3,30.0,High Risk
+STU-1205,Mathematics,50.0,50.0,6,4,0,0,1,1,1,1,1,2,3,55.0,Moderate Support
+STU-1206,Mathematics,50.0,45.0,28,3,1,0,1,1,0,1,1,1,4,45.0,High Risk
+STU-1207,Mathematics,35.0,35.0,5,2,3,0,1,1,0,1,1,1,3,35.0,High Risk
+STU-1208,Mathematics,55.0,60.0,10,2,0,0,0,1,1,1,1,1,3,65.0,Moderate Support
+STU-1209,Mathematics,45.0,45.0,6,1,0,0,1,1,0,1,0,2,3,50.0,Moderate Support
+STU-1210,Mathematics,35.0,35.0,6,3,0,0,1,1,1,1,1,2,4,35.0,High Risk
+STU-1211,Mathematics,40.0,40.0,10,4,0,0,1,1,1,1,1,1,3,40.0,High Risk
+STU-1212,Mathematics,60.0,60.0,13,2,0,0,1,1,0,1,1,1,3,65.0,Moderate Support
+STU-1213,Mathematics,60.0,65.0,0,2,0,1,1,1,0,1,1,1,3,70.0,On Track
+STU-1214,Mathematics,30.0,35.0,15,2,1,0,1,1,1,1,1,1,4,40.0,High Risk
+STU-1215,Mathematics,40.0,50.0,12,1,0,0,1,1,0,1,0,1,2,50.0,Moderate Support
+STU-1216,Mathematics,70.0,75.0,2,2,0,0,0,1,0,1,1,2,4,75.0,On Track
+STU-1217,Mathematics,30.0,30.0,22,2,2,0,0,1,0,1,1,1,4,20.0,High Risk
+STU-1218,Mathematics,30.0,30.0,13,2,1,0,1,1,0,1,1,1,2,40.0,High Risk
+STU-1219,Mathematics,35.0,35.0,3,1,0,0,1,1,0,1,0,2,3,40.0,High Risk
+STU-1220,Mathematics,45.0,50.0,4,3,0,0,1,1,1,1,1,1,3,50.0,Moderate Support
+STU-1221,Mathematics,30.0,30.0,2,2,0,0,1,0,1,1,1,2,2,30.0,High Risk
+STU-1222,Mathematics,30.0,25.0,0,3,1,0,1,0,1,1,0,1,3,0.0,High Risk
+STU-1223,Mathematics,80.0,80.0,2,2,0,1,0,0,0,1,1,1,3,85.0,On Track
+STU-1224,Mathematics,60.0,65.0,0,2,0,0,1,1,0,1,1,2,3,65.0,Moderate Support
+STU-1225,Mathematics,65.0,65.0,0,3,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1226,Mathematics,45.0,40.0,16,2,1,0,0,0,1,1,1,1,3,35.0,High Risk
+STU-1227,Mathematics,80.0,75.0,10,2,0,0,0,0,1,1,1,1,3,75.0,On Track
+STU-1228,Mathematics,60.0,55.0,2,2,0,0,1,1,0,1,1,1,3,60.0,Moderate Support
+STU-1229,Mathematics,50.0,40.0,14,2,0,1,1,1,1,1,1,4,3,45.0,High Risk
+STU-1230,Mathematics,60.0,50.0,10,3,0,0,0,0,1,1,1,2,2,60.0,Moderate Support
+STU-1231,Mathematics,65.0,65.0,14,2,0,0,0,0,1,1,1,1,2,70.0,On Track
+STU-1232,Mathematics,55.0,55.0,4,2,0,0,1,1,1,1,1,2,5,55.0,Moderate Support
+STU-1233,Mathematics,55.0,45.0,14,2,0,1,1,0,1,1,1,1,5,45.0,High Risk
+STU-1234,Mathematics,70.0,65.0,2,2,0,0,1,1,1,1,1,1,2,65.0,Moderate Support
+STU-1235,Mathematics,45.0,35.0,18,2,0,0,1,1,0,1,1,2,4,30.0,High Risk
+STU-1236,Mathematics,55.0,45.0,10,3,0,0,0,0,1,1,1,2,3,50.0,Moderate Support
+STU-1237,Mathematics,70.0,65.0,4,2,0,0,0,1,1,1,1,1,4,65.0,Moderate Support
+STU-1238,Mathematics,65.0,60.0,20,1,0,0,0,0,0,1,1,1,5,60.0,Moderate Support
+STU-1239,Mathematics,65.0,55.0,2,2,0,0,0,0,1,1,0,3,1,55.0,Moderate Support
+STU-1240,Mathematics,35.0,35.0,0,2,1,0,0,0,0,0,1,1,5,0.0,High Risk
+STU-1241,Mathematics,60.0,60.0,14,2,0,0,0,0,1,1,1,2,5,60.0,Moderate Support
+STU-1242,Mathematics,50.0,55.0,2,2,0,0,1,1,0,1,1,2,3,60.0,Moderate Support
+STU-1243,Mathematics,30.0,0.0,0,1,0,0,0,0,1,1,1,1,4,0.0,High Risk
+STU-1244,Mathematics,65.0,60.0,0,1,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1245,Mathematics,35.0,0.0,0,3,0,0,1,1,0,1,1,2,4,0.0,High Risk
+STU-1246,Mathematics,90.0,90.0,6,1,0,0,0,0,0,1,1,3,3,90.0,On Track
+STU-1247,Mathematics,60.0,60.0,4,1,0,0,0,0,0,1,1,2,2,65.0,Moderate Support
+STU-1248,Mathematics,30.0,40.0,16,1,3,0,0,0,0,0,1,1,4,40.0,High Risk
+STU-1249,Mathematics,15.0,25.0,8,2,1,0,1,0,0,1,1,1,3,25.0,High Risk
+STU-1250,Mathematics,65.0,75.0,0,1,0,0,0,1,0,1,1,1,3,75.0,On Track
+STU-1251,Mathematics,30.0,40.0,0,1,1,0,0,0,0,0,1,2,4,40.0,High Risk
+STU-1252,Mathematics,35.0,50.0,6,2,0,1,1,0,0,1,1,3,3,50.0,Moderate Support
+STU-1253,Mathematics,30.0,45.0,4,1,1,0,0,0,0,0,1,1,2,40.0,High Risk
+STU-1254,Mathematics,40.0,45.0,0,1,0,0,0,0,1,1,0,2,3,40.0,High Risk
+STU-1255,Mathematics,40.0,60.0,0,1,0,0,0,0,0,1,1,1,4,60.0,Moderate Support
+STU-1256,Mathematics,35.0,45.0,2,1,1,0,1,0,1,1,1,2,4,40.0,High Risk
+STU-1257,Mathematics,70.0,60.0,6,4,0,0,1,1,1,1,1,1,2,65.0,Moderate Support
+STU-1258,Mathematics,55.0,55.0,12,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1259,Mathematics,75.0,70.0,8,2,0,0,0,0,1,1,1,1,2,70.0,On Track
+STU-1260,Mathematics,50.0,45.0,0,4,0,0,0,1,1,1,1,1,4,0.0,High Risk
+STU-1261,Mathematics,85.0,90.0,21,2,0,0,1,1,0,1,1,1,1,90.0,On Track
+STU-1262,Mathematics,40.0,40.0,2,2,0,0,1,1,0,1,1,1,3,40.0,High Risk
+STU-1263,Mathematics,65.0,60.0,1,3,0,0,0,0,1,1,0,1,3,60.0,Moderate Support
+STU-1264,Mathematics,50.0,45.0,4,3,0,0,0,0,1,1,0,1,2,45.0,High Risk
+STU-1265,Mathematics,45.0,50.0,0,3,0,0,1,1,1,1,1,1,3,0.0,High Risk
+STU-1266,Mathematics,85.0,85.0,13,2,0,0,1,1,1,1,1,2,2,85.0,On Track
+STU-1267,Mathematics,45.0,45.0,2,2,0,0,0,1,1,1,1,1,4,50.0,Moderate Support
+STU-1268,Mathematics,60.0,50.0,8,2,0,0,0,1,1,1,1,2,3,55.0,Moderate Support
+STU-1269,Mathematics,50.0,45.0,10,2,0,0,1,1,1,1,1,1,4,50.0,Moderate Support
+STU-1270,Mathematics,30.0,0.0,0,2,0,0,1,0,0,0,1,2,3,0.0,High Risk
+STU-1271,Mathematics,45.0,45.0,15,2,2,0,1,1,1,1,1,1,3,45.0,High Risk
+STU-1272,Mathematics,75.0,70.0,4,4,0,0,1,1,1,1,1,1,5,70.0,On Track
+STU-1273,Mathematics,55.0,55.0,2,2,0,0,1,1,0,1,0,2,4,55.0,Moderate Support
+STU-1274,Mathematics,75.0,70.0,2,2,0,0,1,1,1,1,0,1,5,70.0,On Track
+STU-1275,Mathematics,50.0,50.0,2,2,0,0,1,1,0,1,1,2,3,50.0,Moderate Support
+STU-1276,Mathematics,60.0,60.0,6,2,0,1,1,1,0,1,1,2,4,60.0,Moderate Support
+STU-1277,Mathematics,50.0,45.0,75,2,0,0,0,0,0,0,1,2,1,45.0,High Risk
+STU-1278,Mathematics,45.0,45.0,22,1,0,0,0,1,1,1,1,2,2,45.0,High Risk
+STU-1279,Mathematics,45.0,40.0,15,2,1,1,1,0,1,1,1,1,4,40.0,High Risk
+STU-1280,Mathematics,50.0,55.0,8,1,0,0,0,1,1,1,1,2,2,50.0,Moderate Support
+STU-1281,Mathematics,40.0,40.0,30,1,0,0,0,1,1,1,1,2,5,40.0,High Risk
+STU-1282,Mathematics,55.0,45.0,19,1,1,0,0,0,0,1,1,1,4,50.0,Moderate Support
+STU-1283,Mathematics,60.0,60.0,1,4,0,0,1,1,1,1,0,2,2,60.0,Moderate Support
+STU-1284,Mathematics,40.0,45.0,4,2,0,1,0,0,1,1,1,2,4,50.0,Moderate Support
+STU-1285,Mathematics,50.0,45.0,4,2,0,0,1,0,0,1,1,1,4,55.0,Moderate Support
+STU-1286,Mathematics,60.0,50.0,2,2,0,0,0,1,0,1,1,1,3,55.0,Moderate Support
+STU-1287,Mathematics,90.0,90.0,5,3,0,0,1,1,0,1,1,1,3,95.0,On Track
+STU-1288,Mathematics,65.0,60.0,6,3,0,0,1,1,0,1,1,1,3,60.0,Moderate Support
+STU-1289,Mathematics,75.0,70.0,6,3,0,0,0,1,1,1,1,1,2,70.0,On Track
+STU-1290,Mathematics,75.0,65.0,9,2,0,0,1,1,1,1,1,1,4,75.0,On Track
+STU-1291,Mathematics,60.0,55.0,11,2,0,0,1,1,1,1,1,1,3,55.0,Moderate Support
+STU-1292,Mathematics,75.0,75.0,0,3,0,0,1,1,0,1,1,1,2,75.0,On Track
+STU-1293,Mathematics,60.0,60.0,12,2,1,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1294,Mathematics,90.0,90.0,6,4,0,0,1,1,0,1,0,2,1,90.0,On Track
+STU-1295,Mathematics,70.0,65.0,8,3,0,0,1,1,1,1,1,2,4,70.0,On Track
+STU-1296,Mathematics,70.0,60.0,4,1,0,0,1,1,0,1,1,1,4,55.0,Moderate Support
+STU-1297,Mathematics,50.0,45.0,0,2,0,0,1,1,1,1,1,2,3,0.0,High Risk
+STU-1298,Mathematics,50.0,40.0,10,2,0,0,1,1,0,1,1,2,4,40.0,High Risk
+STU-1299,Mathematics,70.0,65.0,0,4,0,0,1,1,0,1,1,1,3,70.0,On Track
+STU-1300,Mathematics,80.0,75.0,5,1,0,0,1,1,0,1,1,1,4,80.0,On Track
+STU-1301,Mathematics,60.0,50.0,14,2,0,0,1,0,0,1,1,1,2,55.0,Moderate Support
+STU-1302,Mathematics,55.0,55.0,0,1,0,0,0,1,0,1,1,2,1,50.0,Moderate Support
+STU-1303,Mathematics,75.0,60.0,0,3,0,0,1,1,0,1,1,2,3,70.0,On Track
+STU-1304,Mathematics,85.0,85.0,0,4,0,0,1,1,1,1,1,1,2,90.0,On Track
+STU-1305,Mathematics,75.0,70.0,20,2,1,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1306,Mathematics,70.0,60.0,8,2,1,0,1,1,1,1,1,1,4,60.0,Moderate Support
+STU-1307,Mathematics,85.0,90.0,0,1,0,0,0,0,1,1,0,1,5,90.0,On Track
+STU-1308,Mathematics,40.0,45.0,38,1,1,0,1,1,0,1,1,2,3,40.0,High Risk
+STU-1309,Mathematics,75.0,60.0,0,2,1,0,0,0,1,1,0,1,5,60.0,Moderate Support
+STU-1310,Mathematics,60.0,50.0,18,2,1,1,1,0,1,1,1,1,4,50.0,Moderate Support
+STU-1311,Mathematics,45.0,45.0,0,2,1,0,0,0,1,1,0,1,2,0.0,High Risk
+STU-1312,Mathematics,70.0,60.0,20,2,0,0,1,0,0,0,1,3,4,65.0,Moderate Support
+STU-1313,Mathematics,65.0,55.0,3,2,1,0,0,0,0,1,1,1,5,55.0,Moderate Support
+STU-1314,Mathematics,65.0,50.0,22,2,1,0,1,1,0,1,1,2,2,55.0,Moderate Support
+STU-1315,Mathematics,75.0,65.0,14,3,2,0,0,0,0,1,1,1,1,65.0,Moderate Support
+STU-1316,Mathematics,65.0,55.0,40,3,1,0,0,0,0,1,1,1,1,55.0,Moderate Support
+STU-1317,Mathematics,40.0,40.0,0,2,0,0,1,1,1,1,1,2,3,0.0,High Risk
+STU-1318,Mathematics,45.0,50.0,9,3,0,0,1,1,1,1,1,1,3,45.0,High Risk
+STU-1319,Mathematics,55.0,55.0,0,3,0,0,1,1,1,1,1,1,3,50.0,Moderate Support
+STU-1320,Mathematics,55.0,55.0,2,2,0,0,1,1,0,1,1,1,4,55.0,Moderate Support
+STU-1321,Mathematics,65.0,65.0,23,2,0,0,1,1,0,1,1,1,2,65.0,Moderate Support
+STU-1322,Mathematics,55.0,45.0,12,2,0,0,1,0,0,1,0,1,2,45.0,High Risk
+STU-1323,Mathematics,55.0,55.0,3,3,0,0,1,1,1,1,1,1,3,55.0,Moderate Support
+STU-1324,Mathematics,60.0,70.0,1,3,0,0,1,0,0,1,1,1,4,75.0,On Track
+STU-1325,Mathematics,80.0,75.0,0,3,0,0,0,0,0,1,1,2,3,75.0,On Track
+STU-1326,Mathematics,45.0,60.0,3,3,0,0,0,0,1,1,1,1,3,55.0,Moderate Support
+STU-1327,Mathematics,70.0,75.0,3,1,0,0,0,0,1,1,1,1,3,80.0,On Track
+STU-1328,Mathematics,55.0,50.0,8,1,0,0,1,0,0,1,1,4,4,50.0,Moderate Support
+STU-1329,Mathematics,50.0,45.0,7,3,0,0,1,1,1,1,1,1,4,45.0,High Risk
+STU-1330,Mathematics,70.0,70.0,4,3,0,0,1,1,0,1,1,2,3,70.0,On Track
+STU-1331,Mathematics,45.0,40.0,2,4,0,0,1,0,1,1,1,1,5,40.0,High Risk
+STU-1332,Mathematics,60.0,70.0,7,3,0,0,1,0,0,1,1,1,4,70.0,On Track
+STU-1333,Mathematics,35.0,0.0,0,2,0,0,0,0,1,1,1,1,3,0.0,High Risk
+STU-1334,Mathematics,40.0,40.0,0,2,0,0,0,0,1,1,1,1,3,0.0,High Risk
+STU-1335,Mathematics,50.0,45.0,0,4,0,0,0,0,1,1,0,2,4,0.0,High Risk
+STU-1336,Mathematics,80.0,75.0,16,3,0,0,0,0,0,1,1,1,4,75.0,On Track
+STU-1337,Mathematics,70.0,65.0,12,3,1,0,0,1,0,1,0,1,4,65.0,Moderate Support
+STU-1338,Mathematics,35.0,40.0,0,2,0,0,1,1,0,1,1,1,3,0.0,High Risk
+STU-1339,Mathematics,80.0,75.0,7,4,0,0,1,0,0,1,1,1,3,85.0,On Track
+STU-1340,Mathematics,45.0,50.0,4,2,0,0,1,1,0,1,1,1,3,50.0,Moderate Support
+STU-1341,Mathematics,55.0,60.0,4,3,1,0,0,1,1,1,1,1,3,55.0,Moderate Support
+STU-1342,Mathematics,50.0,50.0,0,2,1,0,1,0,1,1,1,1,3,0.0,High Risk
+STU-1343,Mathematics,80.0,75.0,11,2,0,0,0,0,1,1,1,1,3,75.0,On Track
+STU-1344,Mathematics,45.0,40.0,0,2,1,0,1,0,0,1,1,1,3,0.0,High Risk
+STU-1345,Mathematics,55.0,50.0,4,3,0,0,1,0,0,1,1,1,3,50.0,Moderate Support
+STU-1346,Mathematics,65.0,65.0,7,3,0,0,0,0,0,1,1,1,4,70.0,On Track
+STU-1347,Mathematics,80.0,75.0,9,3,0,0,0,0,0,1,1,1,3,80.0,On Track
+STU-1348,Mathematics,50.0,50.0,0,3,0,0,1,1,0,1,1,1,4,45.0,High Risk
+STU-1349,Mathematics,65.0,75.0,0,3,0,0,1,1,1,1,1,1,4,75.0,On Track
+STU-1350,Mathematics,55.0,65.0,10,1,1,0,1,0,0,1,1,2,5,65.0,Moderate Support
+STU-1351,Mathematics,40.0,35.0,8,2,3,0,0,0,0,1,1,3,4,40.0,High Risk
+STU-1352,Mathematics,65.0,65.0,2,2,0,0,1,1,0,1,1,2,5,65.0,Moderate Support
+STU-1353,Mathematics,40.0,35.0,7,1,1,0,0,0,0,0,1,1,3,40.0,High Risk
+STU-1354,Mathematics,40.0,40.0,4,1,1,0,1,0,0,1,1,3,4,40.0,High Risk
+STU-1355,Mathematics,65.0,55.0,4,2,0,0,1,1,1,1,1,2,5,55.0,Moderate Support
+STU-1356,Mathematics,50.0,45.0,0,2,0,0,1,0,0,1,0,1,3,45.0,High Risk
+STU-1357,Mathematics,60.0,65.0,4,2,0,0,1,1,1,1,1,2,3,65.0,Moderate Support
+STU-1358,Mathematics,60.0,60.0,2,2,0,0,0,0,0,1,0,2,2,55.0,Moderate Support
+STU-1359,Mathematics,50.0,50.0,4,1,0,0,0,0,0,1,1,2,3,50.0,Moderate Support
+STU-1360,Mathematics,90.0,80.0,0,3,0,0,0,0,0,1,1,2,3,80.0,On Track
+STU-1361,Mathematics,65.0,65.0,0,2,0,0,0,0,0,1,0,3,3,65.0,Moderate Support
+STU-1362,Mathematics,65.0,60.0,2,2,1,0,0,0,1,0,0,2,4,60.0,Moderate Support
+STU-1363,Mathematics,55.0,55.0,0,2,0,0,1,0,0,1,1,2,3,50.0,Moderate Support
+STU-1364,Mathematics,80.0,75.0,0,2,0,0,1,1,1,1,1,1,3,75.0,On Track
+STU-1365,Mathematics,60.0,55.0,0,2,0,0,0,0,0,1,0,2,2,60.0,Moderate Support
+STU-1366,Mathematics,50.0,50.0,4,2,0,0,1,1,0,1,0,2,3,50.0,Moderate Support
+STU-1367,Mathematics,65.0,65.0,0,3,0,0,0,1,0,1,1,2,2,65.0,Moderate Support
+STU-1368,Mathematics,35.0,30.0,0,1,1,0,1,1,0,1,1,3,2,0.0,High Risk
+STU-1369,Mathematics,55.0,50.0,0,1,0,0,1,1,0,1,1,2,2,50.0,Moderate Support
+STU-1370,Mathematics,70.0,60.0,10,2,0,0,1,1,0,1,1,3,2,55.0,Moderate Support
+STU-1371,Mathematics,35.0,35.0,4,2,2,0,0,0,1,1,0,2,2,45.0,High Risk
+STU-1372,Mathematics,70.0,60.0,3,1,0,0,1,1,1,0,1,3,3,60.0,Moderate Support
+STU-1373,Mathematics,65.0,55.0,8,3,0,0,0,0,1,1,0,1,4,55.0,Moderate Support
+STU-1374,Mathematics,30.0,25.0,14,1,0,0,0,0,1,1,1,1,5,25.0,High Risk
+STU-1375,Mathematics,95.0,90.0,0,3,0,0,0,0,0,1,1,2,4,95.0,On Track
+STU-1376,Mathematics,40.0,40.0,2,3,0,0,0,0,0,1,1,4,3,50.0,Moderate Support
+STU-1377,Mathematics,75.0,70.0,4,3,2,0,1,1,0,1,1,2,4,75.0,On Track
+STU-1378,Mathematics,40.0,45.0,4,2,0,0,0,1,1,1,1,1,4,50.0,Moderate Support
+STU-1379,Mathematics,75.0,75.0,0,2,0,0,0,1,0,1,1,1,1,75.0,On Track
+STU-1380,Mathematics,50.0,50.0,17,2,0,0,1,1,1,1,1,1,5,50.0,Moderate Support
+STU-1381,Mathematics,75.0,70.0,4,2,0,0,0,1,1,1,1,1,2,70.0,On Track
+STU-1382,Mathematics,35.0,30.0,5,1,0,0,0,0,1,1,1,2,4,35.0,High Risk
+STU-1383,Mathematics,55.0,55.0,2,2,0,0,0,0,1,1,1,2,4,50.0,Moderate Support
+STU-1384,Mathematics,30.0,25.0,0,1,1,0,0,0,0,1,0,2,3,0.0,High Risk
+STU-1385,Mathematics,30.0,25.0,14,1,1,0,0,1,0,1,0,2,4,25.0,High Risk
+STU-1386,Mathematics,50.0,45.0,2,3,0,0,0,1,0,1,0,2,3,50.0,Moderate Support
+STU-1387,Mathematics,30.0,25.0,7,1,0,0,1,1,1,1,1,3,4,30.0,High Risk
+STU-1388,Mathematics,35.0,25.0,0,3,1,0,0,0,1,1,1,1,4,0.0,High Risk
+STU-1389,Mathematics,35.0,45.0,0,2,0,0,1,1,0,1,1,1,3,40.0,High Risk
+STU-1390,Mathematics,30.0,25.0,0,2,1,0,0,0,1,1,0,2,1,0.0,High Risk
+STU-1391,Mathematics,45.0,45.0,11,2,2,0,1,1,0,1,0,1,5,45.0,High Risk
+STU-1392,Mathematics,70.0,80.0,3,1,0,0,0,0,0,1,1,2,4,80.0,On Track
+STU-1393,Mathematics,50.0,40.0,3,1,3,0,0,0,0,1,0,1,5,35.0,High Risk
+STU-1394,Mathematics,55.0,60.0,0,1,0,0,0,0,0,1,1,3,4,50.0,Moderate Support
+STU-1395,Mathematics,40.0,45.0,5,1,0,0,0,0,0,1,1,1,2,45.0,High Risk
+STU-1396,Language (Portuguese),0.0,55.0,4,2,0,1,0,0,0,1,0,2,3,55.0,Moderate Support
+STU-1397,Language (Portuguese),45.0,55.0,2,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1398,Language (Portuguese),60.0,65.0,6,2,0,1,0,0,0,1,1,1,3,60.0,Moderate Support
+STU-1399,Language (Portuguese),70.0,70.0,0,3,0,0,1,0,1,1,1,1,2,70.0,On Track
+STU-1400,Language (Portuguese),55.0,65.0,0,2,0,0,1,0,0,1,0,1,3,65.0,Moderate Support
+STU-1401,Language (Portuguese),60.0,60.0,6,2,0,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1402,Language (Portuguese),65.0,60.0,0,2,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1403,Language (Portuguese),50.0,65.0,2,2,0,1,1,0,0,1,0,2,1,65.0,Moderate Support
+STU-1404,Language (Portuguese),75.0,80.0,0,2,0,0,1,0,0,1,1,1,2,85.0,On Track
+STU-1405,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,1,1,1,1,5,65.0,Moderate Support
+STU-1406,Language (Portuguese),70.0,70.0,2,2,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1407,Language (Portuguese),50.0,60.0,0,3,0,0,1,0,1,1,1,3,2,65.0,Moderate Support
+STU-1408,Language (Portuguese),60.0,65.0,0,1,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1409,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,0,1,1,2,4,65.0,Moderate Support
+STU-1410,Language (Portuguese),70.0,70.0,0,3,0,0,1,0,0,1,1,1,5,75.0,On Track
+STU-1411,Language (Portuguese),85.0,85.0,6,1,0,0,1,0,0,1,1,1,4,85.0,On Track
+STU-1412,Language (Portuguese),65.0,65.0,10,3,0,0,1,0,1,1,1,1,2,70.0,On Track
+STU-1413,Language (Portuguese),65.0,70.0,2,2,0,1,1,0,1,1,0,3,3,70.0,On Track
+STU-1414,Language (Portuguese),40.0,40.0,2,1,3,0,1,1,1,1,1,1,5,35.0,High Risk
+STU-1415,Language (Portuguese),60.0,60.0,6,1,0,0,0,0,1,1,1,1,1,60.0,Moderate Support
+STU-1416,Language (Portuguese),60.0,65.0,0,2,0,0,0,0,0,1,1,1,4,70.0,On Track
+STU-1417,Language (Portuguese),55.0,60.0,0,1,0,0,1,1,0,1,1,1,4,60.0,Moderate Support
+STU-1418,Language (Portuguese),60.0,65.0,0,2,0,0,0,0,1,1,1,1,5,70.0,On Track
+STU-1419,Language (Portuguese),50.0,50.0,2,2,0,0,1,0,1,1,1,2,4,50.0,Moderate Support
+STU-1420,Language (Portuguese),50.0,55.0,2,3,0,1,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1421,Language (Portuguese),50.0,55.0,6,1,0,0,1,0,0,1,1,1,2,60.0,Moderate Support
+STU-1422,Language (Portuguese),55.0,60.0,8,1,0,0,1,0,0,1,1,1,2,60.0,Moderate Support
+STU-1423,Language (Portuguese),55.0,55.0,0,1,0,0,0,0,0,1,1,1,2,55.0,Moderate Support
+STU-1424,Language (Portuguese),60.0,60.0,2,2,0,1,1,1,1,1,1,1,3,65.0,Moderate Support
+STU-1425,Language (Portuguese),60.0,55.0,4,2,0,0,1,1,1,1,1,1,4,60.0,Moderate Support
+STU-1426,Language (Portuguese),50.0,55.0,0,2,0,0,1,1,0,1,1,1,4,55.0,Moderate Support
+STU-1427,Language (Portuguese),75.0,75.0,2,2,0,0,1,0,1,1,1,2,3,75.0,On Track
+STU-1428,Language (Portuguese),65.0,70.0,0,2,0,0,1,0,1,1,1,1,5,75.0,On Track
+STU-1429,Language (Portuguese),65.0,60.0,0,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1430,Language (Portuguese),60.0,60.0,4,1,0,0,1,0,0,1,1,1,4,60.0,Moderate Support
+STU-1431,Language (Portuguese),55.0,55.0,4,1,0,0,1,0,1,1,0,2,5,55.0,Moderate Support
+STU-1432,Language (Portuguese),70.0,70.0,0,3,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1433,Language (Portuguese),65.0,65.0,4,3,0,0,1,0,1,1,1,2,4,65.0,Moderate Support
+STU-1434,Language (Portuguese),55.0,60.0,2,3,0,1,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1435,Language (Portuguese),70.0,65.0,8,1,0,1,1,0,1,1,0,1,3,60.0,Moderate Support
+STU-1436,Language (Portuguese),55.0,55.0,16,2,0,0,1,0,1,1,1,2,3,50.0,Moderate Support
+STU-1437,Language (Portuguese),50.0,55.0,8,1,0,0,1,0,0,1,1,1,4,55.0,Moderate Support
+STU-1438,Language (Portuguese),70.0,75.0,0,2,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-1439,Language (Portuguese),45.0,50.0,0,1,0,1,1,0,0,1,1,1,4,50.0,Moderate Support
+STU-1440,Language (Portuguese),50.0,55.0,14,2,1,1,0,0,1,1,1,2,3,55.0,Moderate Support
+STU-1441,Language (Portuguese),50.0,55.0,4,2,0,1,1,1,1,1,1,1,2,55.0,Moderate Support
+STU-1442,Language (Portuguese),65.0,60.0,6,2,0,0,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1443,Language (Portuguese),85.0,85.0,2,4,0,0,0,0,1,1,1,1,2,85.0,On Track
+STU-1444,Language (Portuguese),55.0,60.0,4,2,0,0,1,0,0,1,0,1,3,65.0,Moderate Support
+STU-1445,Language (Portuguese),65.0,60.0,2,2,0,1,1,0,1,1,1,1,4,60.0,Moderate Support
+STU-1446,Language (Portuguese),70.0,65.0,0,2,0,0,1,0,0,1,1,3,3,65.0,Moderate Support
+STU-1447,Language (Portuguese),80.0,70.0,0,2,0,0,1,0,0,1,1,1,3,80.0,On Track
+STU-1448,Language (Portuguese),50.0,45.0,4,1,0,0,0,0,0,1,0,2,5,45.0,High Risk
+STU-1449,Language (Portuguese),65.0,60.0,0,1,0,1,1,0,0,1,1,1,3,60.0,Moderate Support
+STU-1450,Language (Portuguese),65.0,60.0,0,1,0,0,0,0,0,1,1,1,3,65.0,Moderate Support
+STU-1451,Language (Portuguese),60.0,65.0,2,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1452,Language (Portuguese),75.0,70.0,0,2,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-1453,Language (Portuguese),75.0,75.0,8,2,0,0,1,0,1,1,0,1,2,80.0,On Track
+STU-1454,Language (Portuguese),70.0,65.0,0,2,0,1,1,0,1,1,1,1,3,70.0,On Track
+STU-1455,Language (Portuguese),80.0,75.0,2,2,0,0,1,1,0,1,1,1,2,80.0,On Track
+STU-1456,Language (Portuguese),85.0,80.0,0,2,0,0,1,0,1,1,0,1,4,80.0,On Track
+STU-1457,Language (Portuguese),50.0,50.0,0,1,0,1,1,0,1,1,1,4,5,80.0,On Track
+STU-1458,Language (Portuguese),65.0,65.0,0,2,0,1,0,0,1,1,1,1,4,50.0,Moderate Support
+STU-1459,Language (Portuguese),70.0,65.0,0,3,0,1,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1460,Language (Portuguese),65.0,60.0,0,2,0,1,0,0,1,1,1,1,4,60.0,Moderate Support
+STU-1461,Language (Portuguese),80.0,75.0,2,2,0,0,1,0,1,1,1,3,4,80.0,On Track
+STU-1462,Language (Portuguese),55.0,60.0,0,4,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1463,Language (Portuguese),50.0,45.0,0,4,0,1,1,0,0,1,1,1,3,50.0,Moderate Support
+STU-1464,Language (Portuguese),55.0,50.0,0,2,0,1,1,0,0,1,1,2,1,55.0,Moderate Support
+STU-1465,Language (Portuguese),75.0,75.0,6,4,0,0,1,0,0,1,1,2,4,75.0,On Track
+STU-1466,Language (Portuguese),65.0,55.0,2,4,0,0,1,0,0,1,1,2,3,55.0,Moderate Support
+STU-1467,Language (Portuguese),55.0,45.0,0,4,0,0,0,0,0,1,1,1,3,50.0,Moderate Support
+STU-1468,Language (Portuguese),65.0,55.0,2,2,0,1,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1469,Language (Portuguese),65.0,65.0,0,1,0,0,0,0,1,1,0,1,3,70.0,On Track
+STU-1470,Language (Portuguese),55.0,55.0,4,2,0,1,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1471,Language (Portuguese),55.0,55.0,0,2,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1472,Language (Portuguese),60.0,55.0,0,4,0,0,0,0,1,1,1,2,4,55.0,Moderate Support
+STU-1473,Language (Portuguese),65.0,65.0,1,4,0,0,0,0,0,1,1,1,2,65.0,Moderate Support
+STU-1474,Language (Portuguese),45.0,45.0,0,1,3,1,1,0,1,0,1,2,5,50.0,Moderate Support
+STU-1475,Language (Portuguese),60.0,55.0,14,2,0,0,1,0,0,1,1,1,4,55.0,Moderate Support
+STU-1476,Language (Portuguese),55.0,55.0,0,1,0,1,1,0,1,1,1,1,2,60.0,Moderate Support
+STU-1477,Language (Portuguese),50.0,45.0,2,3,0,1,0,0,0,1,1,1,3,45.0,High Risk
+STU-1478,Language (Portuguese),60.0,55.0,4,2,0,0,1,0,0,1,1,1,4,55.0,Moderate Support
+STU-1479,Language (Portuguese),65.0,60.0,2,2,0,0,0,1,1,1,1,2,3,65.0,Moderate Support
+STU-1480,Language (Portuguese),65.0,60.0,2,2,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1481,Language (Portuguese),60.0,55.0,4,2,0,0,0,0,0,1,1,2,4,60.0,Moderate Support
+STU-1482,Language (Portuguese),65.0,55.0,6,2,0,0,1,0,0,1,0,1,3,55.0,Moderate Support
+STU-1483,Language (Portuguese),75.0,75.0,4,3,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-1484,Language (Portuguese),60.0,50.0,6,2,0,0,0,0,1,1,1,2,4,55.0,Moderate Support
+STU-1485,Language (Portuguese),45.0,45.0,6,2,0,0,1,0,0,1,0,1,1,50.0,Moderate Support
+STU-1486,Language (Portuguese),45.0,55.0,2,3,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1487,Language (Portuguese),70.0,65.0,6,1,0,0,0,0,1,1,1,1,5,65.0,Moderate Support
+STU-1488,Language (Portuguese),60.0,65.0,0,2,0,1,1,0,0,1,0,1,3,60.0,Moderate Support
+STU-1489,Language (Portuguese),65.0,70.0,2,2,0,0,1,0,1,1,1,2,3,70.0,On Track
+STU-1490,Language (Portuguese),55.0,60.0,2,4,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1491,Language (Portuguese),65.0,65.0,4,4,0,1,1,1,1,1,1,2,1,65.0,Moderate Support
+STU-1492,Language (Portuguese),45.0,55.0,6,1,0,1,1,1,1,1,1,2,3,55.0,Moderate Support
+STU-1493,Language (Portuguese),65.0,60.0,0,2,0,0,1,0,0,1,0,1,3,60.0,Moderate Support
+STU-1494,Language (Portuguese),60.0,65.0,4,1,0,0,0,0,1,1,1,1,3,65.0,Moderate Support
+STU-1495,Language (Portuguese),60.0,65.0,2,3,0,1,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1496,Language (Portuguese),45.0,45.0,12,1,0,1,1,0,1,1,1,1,5,40.0,High Risk
+STU-1497,Language (Portuguese),80.0,80.0,0,3,0,0,1,0,1,1,1,1,4,80.0,On Track
+STU-1498,Language (Portuguese),60.0,65.0,2,1,0,0,1,1,1,1,1,1,3,60.0,Moderate Support
+STU-1499,Language (Portuguese),55.0,50.0,16,2,0,1,1,0,0,1,1,2,3,50.0,Moderate Support
+STU-1500,Language (Portuguese),80.0,80.0,0,2,0,0,1,0,1,1,1,1,4,80.0,On Track
+STU-1501,Language (Portuguese),50.0,50.0,10,4,0,1,0,0,0,1,0,1,3,50.0,Moderate Support
+STU-1502,Language (Portuguese),50.0,50.0,4,4,0,1,1,0,0,1,1,1,1,50.0,Moderate Support
+STU-1503,Language (Portuguese),65.0,70.0,4,3,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1504,Language (Portuguese),60.0,50.0,8,4,0,0,1,0,1,1,1,4,3,55.0,Moderate Support
+STU-1505,Language (Portuguese),75.0,75.0,2,3,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1506,Language (Portuguese),65.0,70.0,4,1,0,0,0,0,1,1,1,1,5,70.0,On Track
+STU-1507,Language (Portuguese),55.0,55.0,4,3,0,1,1,0,1,1,1,1,1,55.0,Moderate Support
+STU-1508,Language (Portuguese),40.0,50.0,12,2,1,1,0,0,1,1,1,1,1,50.0,Moderate Support
+STU-1509,Language (Portuguese),90.0,85.0,10,1,0,0,0,0,0,1,1,1,5,90.0,On Track
+STU-1510,Language (Portuguese),50.0,45.0,4,2,0,0,0,0,1,1,1,1,4,50.0,Moderate Support
+STU-1511,Language (Portuguese),80.0,70.0,6,2,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1512,Language (Portuguese),80.0,75.0,4,2,0,0,1,0,1,1,0,2,4,80.0,On Track
+STU-1513,Language (Portuguese),70.0,70.0,6,1,0,0,0,0,1,1,1,2,4,75.0,On Track
+STU-1514,Language (Portuguese),60.0,55.0,14,2,1,0,1,0,1,1,1,3,2,55.0,Moderate Support
+STU-1515,Language (Portuguese),70.0,65.0,2,1,0,0,0,0,0,1,1,1,4,70.0,On Track
+STU-1516,Language (Portuguese),70.0,70.0,0,2,0,0,0,0,0,1,1,1,2,70.0,On Track
+STU-1517,Language (Portuguese),70.0,65.0,6,4,0,0,1,0,1,1,1,1,5,65.0,Moderate Support
+STU-1518,Language (Portuguese),70.0,60.0,2,2,0,0,1,0,1,1,1,2,2,65.0,Moderate Support
+STU-1519,Language (Portuguese),60.0,65.0,4,1,0,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1520,Language (Portuguese),60.0,55.0,0,2,0,0,0,0,0,1,1,1,4,55.0,Moderate Support
+STU-1521,Language (Portuguese),45.0,45.0,2,1,0,1,0,0,0,1,1,1,5,45.0,High Risk
+STU-1522,Language (Portuguese),50.0,55.0,0,2,0,1,0,0,1,1,1,1,3,55.0,Moderate Support
+STU-1523,Language (Portuguese),45.0,50.0,0,2,2,0,1,0,0,0,0,1,4,55.0,Moderate Support
+STU-1524,Language (Portuguese),70.0,70.0,8,1,0,0,0,0,1,1,1,1,5,75.0,On Track
+STU-1525,Language (Portuguese),65.0,60.0,4,3,0,0,1,0,0,1,1,2,2,65.0,Moderate Support
+STU-1526,Language (Portuguese),50.0,55.0,0,3,0,0,1,0,0,1,1,2,2,60.0,Moderate Support
+STU-1527,Language (Portuguese),50.0,45.0,10,2,3,0,1,0,1,0,1,1,4,40.0,High Risk
+STU-1528,Language (Portuguese),55.0,50.0,8,1,0,0,1,0,0,1,1,3,2,55.0,Moderate Support
+STU-1529,Language (Portuguese),55.0,60.0,6,1,0,0,1,0,1,1,1,3,3,65.0,Moderate Support
+STU-1530,Language (Portuguese),65.0,60.0,2,1,0,0,1,0,0,1,1,1,4,60.0,Moderate Support
+STU-1531,Language (Portuguese),75.0,65.0,12,1,0,0,0,0,0,1,1,1,2,70.0,On Track
+STU-1532,Language (Portuguese),45.0,45.0,4,1,0,0,0,0,0,1,0,4,2,55.0,Moderate Support
+STU-1533,Language (Portuguese),65.0,55.0,12,1,1,0,0,0,0,1,0,1,3,55.0,Moderate Support
+STU-1534,Language (Portuguese),60.0,55.0,2,2,0,0,1,0,0,1,0,4,3,55.0,Moderate Support
+STU-1535,Language (Portuguese),65.0,70.0,4,3,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-1536,Language (Portuguese),50.0,45.0,2,2,0,0,0,0,0,1,0,3,4,50.0,Moderate Support
+STU-1537,Language (Portuguese),70.0,65.0,0,2,0,0,1,0,0,1,0,4,1,65.0,Moderate Support
+STU-1538,Language (Portuguese),55.0,55.0,2,1,0,0,0,0,1,1,1,2,3,60.0,Moderate Support
+STU-1539,Language (Portuguese),60.0,55.0,10,3,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1540,Language (Portuguese),60.0,55.0,8,1,0,0,1,0,1,1,0,2,3,55.0,Moderate Support
+STU-1541,Language (Portuguese),45.0,45.0,4,1,0,0,1,0,1,1,1,2,3,50.0,Moderate Support
+STU-1542,Language (Portuguese),50.0,50.0,0,2,2,0,0,0,0,1,0,1,4,50.0,Moderate Support
+STU-1543,Language (Portuguese),65.0,70.0,6,1,0,0,0,0,1,1,1,2,3,70.0,On Track
+STU-1544,Language (Portuguese),40.0,45.0,2,1,1,0,0,0,1,1,1,3,5,45.0,High Risk
+STU-1545,Language (Portuguese),45.0,55.0,6,4,0,1,1,0,0,1,1,2,2,55.0,Moderate Support
+STU-1546,Language (Portuguese),45.0,40.0,24,2,0,0,0,0,0,1,0,1,3,45.0,High Risk
+STU-1547,Language (Portuguese),75.0,65.0,0,3,0,0,1,0,1,1,1,1,3,65.0,Moderate Support
+STU-1548,Language (Portuguese),60.0,55.0,4,1,0,0,1,0,1,1,1,2,3,55.0,Moderate Support
+STU-1549,Language (Portuguese),65.0,65.0,2,3,0,0,1,0,1,1,1,1,2,65.0,Moderate Support
+STU-1550,Language (Portuguese),50.0,55.0,4,1,0,0,0,0,0,1,1,1,4,55.0,Moderate Support
+STU-1551,Language (Portuguese),45.0,35.0,22,1,0,0,1,0,0,1,1,1,4,30.0,High Risk
+STU-1552,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,0,1,1,1,4,60.0,Moderate Support
+STU-1553,Language (Portuguese),55.0,50.0,0,1,0,0,1,0,1,0,1,2,4,50.0,Moderate Support
+STU-1554,Language (Portuguese),55.0,55.0,2,2,1,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1555,Language (Portuguese),65.0,60.0,6,2,0,0,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1556,Language (Portuguese),55.0,55.0,6,2,0,0,0,0,0,1,0,1,3,55.0,Moderate Support
+STU-1557,Language (Portuguese),45.0,45.0,16,1,0,0,1,0,0,0,1,1,3,40.0,High Risk
+STU-1558,Language (Portuguese),60.0,55.0,0,1,0,0,0,0,0,1,1,4,5,55.0,Moderate Support
+STU-1559,Language (Portuguese),55.0,45.0,0,1,2,0,0,0,0,0,1,1,3,0.0,High Risk
+STU-1560,Language (Portuguese),45.0,50.0,6,1,1,0,0,0,1,1,0,1,4,50.0,Moderate Support
+STU-1561,Language (Portuguese),65.0,65.0,2,3,0,0,1,1,1,1,1,2,2,65.0,Moderate Support
+STU-1562,Language (Portuguese),55.0,45.0,6,1,0,0,1,0,0,0,1,1,5,55.0,Moderate Support
+STU-1563,Language (Portuguese),65.0,65.0,0,1,0,1,1,0,0,1,0,1,2,65.0,Moderate Support
+STU-1564,Language (Portuguese),35.0,40.0,0,2,0,1,0,1,1,1,0,1,4,40.0,High Risk
+STU-1565,Language (Portuguese),45.0,40.0,14,1,3,0,0,0,0,1,0,1,2,50.0,Moderate Support
+STU-1566,Language (Portuguese),55.0,50.0,6,1,3,0,1,0,1,1,0,3,2,55.0,Moderate Support
+STU-1567,Language (Portuguese),60.0,50.0,4,1,0,0,0,0,0,1,0,3,2,55.0,Moderate Support
+STU-1568,Language (Portuguese),50.0,50.0,0,2,1,0,1,0,0,1,1,1,5,5.0,High Risk
+STU-1569,Language (Portuguese),45.0,40.0,0,1,2,0,0,0,0,1,1,2,4,50.0,Moderate Support
+STU-1570,Language (Portuguese),40.0,40.0,8,1,1,0,0,1,1,0,1,2,3,45.0,High Risk
+STU-1571,Language (Portuguese),35.0,30.0,4,2,2,1,1,0,0,1,1,2,4,40.0,High Risk
+STU-1572,Language (Portuguese),40.0,45.0,2,1,0,0,0,0,1,1,0,2,4,50.0,Moderate Support
+STU-1573,Language (Portuguese),45.0,40.0,2,1,1,0,0,0,0,0,1,1,3,40.0,High Risk
+STU-1574,Language (Portuguese),40.0,40.0,0,2,0,0,0,0,1,0,0,4,3,40.0,High Risk
+STU-1575,Language (Portuguese),40.0,35.0,10,1,3,0,1,0,1,0,0,2,5,40.0,High Risk
+STU-1576,Language (Portuguese),45.0,50.0,0,2,0,0,0,0,0,0,1,1,3,55.0,Moderate Support
+STU-1577,Language (Portuguese),85.0,85.0,0,2,0,0,0,0,0,1,1,1,2,90.0,On Track
+STU-1578,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,0,1,1,1,1,65.0,Moderate Support
+STU-1579,Language (Portuguese),80.0,80.0,0,2,0,0,1,0,0,1,1,1,4,85.0,On Track
+STU-1580,Language (Portuguese),45.0,45.0,4,1,1,0,1,0,1,1,1,3,4,50.0,Moderate Support
+STU-1581,Language (Portuguese),80.0,85.0,0,2,0,0,1,0,1,1,1,2,3,90.0,On Track
+STU-1582,Language (Portuguese),55.0,45.0,0,2,0,0,1,0,1,1,1,1,4,50.0,Moderate Support
+STU-1583,Language (Portuguese),70.0,65.0,0,2,0,0,0,0,1,1,1,1,3,65.0,Moderate Support
+STU-1584,Language (Portuguese),70.0,70.0,0,2,0,0,1,0,1,1,1,2,4,75.0,On Track
+STU-1585,Language (Portuguese),50.0,55.0,0,2,0,0,0,0,1,1,1,2,4,55.0,Moderate Support
+STU-1586,Language (Portuguese),65.0,60.0,0,2,0,0,0,0,1,1,1,2,4,70.0,On Track
+STU-1587,Language (Portuguese),55.0,45.0,4,2,0,0,0,0,1,1,1,1,3,50.0,Moderate Support
+STU-1588,Language (Portuguese),50.0,45.0,8,1,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1589,Language (Portuguese),55.0,55.0,4,2,0,0,1,1,1,1,1,1,2,65.0,Moderate Support
+STU-1590,Language (Portuguese),55.0,50.0,4,2,0,0,1,1,1,1,1,1,4,55.0,Moderate Support
+STU-1591,Language (Portuguese),55.0,60.0,0,2,0,0,0,0,1,1,1,1,2,65.0,Moderate Support
+STU-1592,Language (Portuguese),85.0,90.0,0,2,0,0,1,0,1,1,0,1,4,85.0,On Track
+STU-1593,Language (Portuguese),70.0,65.0,32,2,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1594,Language (Portuguese),70.0,75.0,8,2,0,0,1,0,0,1,1,1,2,80.0,On Track
+STU-1595,Language (Portuguese),55.0,65.0,6,2,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1596,Language (Portuguese),50.0,45.0,0,1,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1597,Language (Portuguese),65.0,70.0,0,2,0,0,0,0,1,1,1,1,2,80.0,On Track
+STU-1598,Language (Portuguese),60.0,65.0,10,2,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1599,Language (Portuguese),45.0,45.0,6,2,0,0,0,0,0,1,0,1,1,50.0,Moderate Support
+STU-1600,Language (Portuguese),60.0,60.0,6,2,0,0,0,0,0,1,1,1,3,65.0,Moderate Support
+STU-1601,Language (Portuguese),60.0,55.0,0,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1602,Language (Portuguese),50.0,55.0,16,2,0,0,0,0,1,1,1,2,4,60.0,Moderate Support
+STU-1603,Language (Portuguese),55.0,50.0,0,1,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1604,Language (Portuguese),65.0,60.0,0,1,0,0,0,0,0,1,1,2,3,60.0,Moderate Support
+STU-1605,Language (Portuguese),70.0,75.0,8,2,0,0,0,0,1,1,1,1,3,80.0,On Track
+STU-1606,Language (Portuguese),65.0,65.0,4,1,0,0,0,0,0,1,1,1,2,70.0,On Track
+STU-1607,Language (Portuguese),50.0,55.0,16,1,0,0,1,0,1,1,1,3,3,60.0,Moderate Support
+STU-1608,Language (Portuguese),70.0,75.0,30,1,1,0,1,0,0,1,1,2,2,80.0,On Track
+STU-1609,Language (Portuguese),55.0,50.0,0,2,0,0,1,0,0,1,1,1,5,55.0,Moderate Support
+STU-1610,Language (Portuguese),70.0,70.0,2,2,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-1611,Language (Portuguese),55.0,60.0,4,2,0,1,1,0,1,1,0,1,4,60.0,Moderate Support
+STU-1612,Language (Portuguese),70.0,75.0,0,2,0,0,1,0,0,1,0,1,4,75.0,On Track
+STU-1613,Language (Portuguese),65.0,65.0,21,1,0,0,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1614,Language (Portuguese),65.0,65.0,6,4,0,0,1,0,1,1,1,2,3,65.0,Moderate Support
+STU-1615,Language (Portuguese),40.0,45.0,14,3,1,0,1,1,0,1,1,1,4,40.0,High Risk
+STU-1616,Language (Portuguese),55.0,55.0,2,2,0,0,1,0,0,1,1,1,3,60.0,Moderate Support
+STU-1617,Language (Portuguese),70.0,75.0,4,2,0,0,0,0,1,1,1,1,3,75.0,On Track
+STU-1618,Language (Portuguese),60.0,65.0,2,1,0,0,1,0,0,1,0,2,3,65.0,Moderate Support
+STU-1619,Language (Portuguese),55.0,60.0,0,3,0,0,1,0,1,1,1,2,4,60.0,Moderate Support
+STU-1620,Language (Portuguese),60.0,60.0,4,4,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1621,Language (Portuguese),65.0,60.0,15,2,0,0,1,0,0,1,1,1,3,60.0,Moderate Support
+STU-1622,Language (Portuguese),65.0,65.0,0,2,0,1,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1623,Language (Portuguese),60.0,55.0,10,2,0,0,1,0,1,1,1,1,4,55.0,Moderate Support
+STU-1624,Language (Portuguese),60.0,55.0,6,1,0,0,1,0,0,1,0,1,2,55.0,Moderate Support
+STU-1625,Language (Portuguese),70.0,80.0,2,2,0,0,0,0,0,1,1,2,4,75.0,On Track
+STU-1626,Language (Portuguese),55.0,45.0,16,2,0,0,0,0,0,1,1,1,4,50.0,Moderate Support
+STU-1627,Language (Portuguese),50.0,50.0,10,2,0,0,1,0,0,1,1,1,2,50.0,Moderate Support
+STU-1628,Language (Portuguese),60.0,65.0,4,1,0,0,1,0,0,1,0,2,3,65.0,Moderate Support
+STU-1629,Language (Portuguese),60.0,60.0,0,3,0,0,1,0,1,1,1,1,3,65.0,Moderate Support
+STU-1630,Language (Portuguese),55.0,50.0,0,2,0,0,1,0,1,1,1,2,2,55.0,Moderate Support
+STU-1631,Language (Portuguese),60.0,60.0,12,3,0,0,1,0,1,1,0,1,3,60.0,Moderate Support
+STU-1632,Language (Portuguese),65.0,65.0,0,2,0,1,0,0,0,1,1,1,3,70.0,On Track
+STU-1633,Language (Portuguese),50.0,45.0,9,2,3,0,1,1,0,1,1,2,3,50.0,Moderate Support
+STU-1634,Language (Portuguese),75.0,80.0,4,3,0,0,1,0,1,1,1,1,3,80.0,On Track
+STU-1635,Language (Portuguese),40.0,40.0,4,2,0,0,0,0,1,1,1,1,3,40.0,High Risk
+STU-1636,Language (Portuguese),85.0,90.0,2,2,0,0,0,0,1,1,1,1,3,85.0,On Track
+STU-1637,Language (Portuguese),50.0,55.0,0,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1638,Language (Portuguese),45.0,50.0,2,2,0,1,1,0,1,1,1,4,3,55.0,Moderate Support
+STU-1639,Language (Portuguese),75.0,75.0,0,3,0,0,0,0,1,1,1,2,2,80.0,On Track
+STU-1640,Language (Portuguese),70.0,60.0,0,2,0,0,0,0,1,1,1,1,2,60.0,Moderate Support
+STU-1641,Language (Portuguese),60.0,65.0,0,2,0,0,1,0,1,1,1,2,5,65.0,Moderate Support
+STU-1642,Language (Portuguese),65.0,65.0,0,2,0,1,1,0,1,1,1,1,5,65.0,Moderate Support
+STU-1643,Language (Portuguese),65.0,65.0,0,2,0,0,1,0,1,1,1,1,2,70.0,On Track
+STU-1644,Language (Portuguese),45.0,45.0,2,2,0,0,1,0,0,1,1,2,4,45.0,High Risk
+STU-1645,Language (Portuguese),60.0,60.0,0,3,0,0,0,0,1,1,1,2,3,60.0,Moderate Support
+STU-1646,Language (Portuguese),80.0,80.0,0,2,0,0,0,0,1,1,1,1,4,80.0,On Track
+STU-1647,Language (Portuguese),45.0,50.0,4,1,0,0,0,0,0,1,1,1,5,50.0,Moderate Support
+STU-1648,Language (Portuguese),70.0,65.0,0,2,0,0,0,0,1,1,1,1,3,65.0,Moderate Support
+STU-1649,Language (Portuguese),50.0,50.0,18,2,1,0,1,0,0,1,1,2,3,50.0,Moderate Support
+STU-1650,Language (Portuguese),45.0,40.0,16,2,1,0,1,0,0,1,1,1,3,50.0,Moderate Support
+STU-1651,Language (Portuguese),40.0,35.0,14,1,1,0,0,0,0,0,1,2,1,35.0,High Risk
+STU-1652,Language (Portuguese),35.0,40.0,26,1,1,0,1,0,1,0,1,1,4,40.0,High Risk
+STU-1653,Language (Portuguese),50.0,40.0,6,1,0,0,1,0,1,1,1,1,2,45.0,High Risk
+STU-1654,Language (Portuguese),70.0,70.0,4,2,0,0,0,0,1,1,0,1,4,75.0,On Track
+STU-1655,Language (Portuguese),55.0,50.0,10,3,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1656,Language (Portuguese),60.0,55.0,4,1,0,0,0,0,0,0,1,1,3,55.0,Moderate Support
+STU-1657,Language (Portuguese),65.0,65.0,2,2,0,0,0,0,1,1,0,3,1,65.0,Moderate Support
+STU-1658,Language (Portuguese),45.0,45.0,14,1,1,0,1,0,0,1,1,4,5,40.0,High Risk
+STU-1659,Language (Portuguese),40.0,35.0,16,2,0,0,0,0,0,0,1,1,5,40.0,High Risk
+STU-1660,Language (Portuguese),55.0,45.0,8,1,1,0,1,0,0,0,1,1,1,50.0,Moderate Support
+STU-1661,Language (Portuguese),75.0,70.0,4,3,0,0,0,0,1,1,1,2,3,75.0,On Track
+STU-1662,Language (Portuguese),75.0,70.0,4,2,0,0,1,0,1,1,0,1,3,70.0,On Track
+STU-1663,Language (Portuguese),75.0,75.0,8,2,0,0,0,0,1,1,1,2,5,75.0,On Track
+STU-1664,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,0,1,1,2,3,60.0,Moderate Support
+STU-1665,Language (Portuguese),70.0,70.0,7,1,0,0,0,0,1,1,1,1,4,75.0,On Track
+STU-1666,Language (Portuguese),70.0,75.0,4,1,0,0,0,1,1,1,1,1,3,75.0,On Track
+STU-1667,Language (Portuguese),55.0,55.0,2,2,0,0,1,1,0,1,1,1,3,60.0,Moderate Support
+STU-1668,Language (Portuguese),65.0,70.0,2,3,0,0,0,0,0,1,1,2,3,75.0,On Track
+STU-1669,Language (Portuguese),55.0,55.0,10,3,0,0,1,0,0,1,1,2,2,55.0,Moderate Support
+STU-1670,Language (Portuguese),50.0,45.0,10,2,0,1,0,0,0,1,0,1,3,50.0,Moderate Support
+STU-1671,Language (Portuguese),60.0,50.0,10,3,0,0,1,0,0,1,1,2,4,55.0,Moderate Support
+STU-1672,Language (Portuguese),75.0,80.0,7,1,0,0,0,0,0,1,1,3,3,80.0,On Track
+STU-1673,Language (Portuguese),55.0,50.0,4,2,0,0,1,0,0,1,0,1,3,55.0,Moderate Support
+STU-1674,Language (Portuguese),45.0,60.0,2,1,0,0,0,0,0,1,1,2,2,65.0,Moderate Support
+STU-1675,Language (Portuguese),35.0,40.0,12,1,3,0,0,0,0,0,1,1,4,25.0,High Risk
+STU-1676,Language (Portuguese),50.0,45.0,8,2,0,0,1,0,0,1,1,1,3,50.0,Moderate Support
+STU-1677,Language (Portuguese),55.0,60.0,0,1,0,0,0,0,0,1,1,1,3,55.0,Moderate Support
+STU-1678,Language (Portuguese),35.0,40.0,8,1,0,0,0,0,0,0,1,2,4,35.0,High Risk
+STU-1679,Language (Portuguese),45.0,55.0,4,2,1,1,1,0,0,1,1,3,3,50.0,Moderate Support
+STU-1680,Language (Portuguese),35.0,40.0,4,1,2,0,0,0,0,0,1,1,2,30.0,High Risk
+STU-1681,Language (Portuguese),70.0,65.0,2,1,0,0,0,0,1,1,0,2,3,60.0,Moderate Support
+STU-1682,Language (Portuguese),60.0,60.0,0,1,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1683,Language (Portuguese),45.0,50.0,0,1,1,0,1,0,1,1,1,2,4,50.0,Moderate Support
+STU-1684,Language (Portuguese),60.0,60.0,2,2,0,0,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1685,Language (Portuguese),70.0,75.0,2,4,0,0,1,0,1,1,1,1,2,85.0,On Track
+STU-1686,Language (Portuguese),50.0,50.0,0,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1687,Language (Portuguese),55.0,50.0,4,2,1,0,0,0,1,0,1,3,4,55.0,Moderate Support
+STU-1688,Language (Portuguese),55.0,60.0,2,3,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1689,Language (Portuguese),55.0,60.0,4,3,0,0,1,0,0,1,0,1,4,70.0,On Track
+STU-1690,Language (Portuguese),55.0,55.0,4,2,0,1,0,0,0,1,0,1,2,65.0,Moderate Support
+STU-1691,Language (Portuguese),55.0,65.0,4,2,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1692,Language (Portuguese),80.0,80.0,2,2,0,0,0,0,1,1,1,1,2,80.0,On Track
+STU-1693,Language (Portuguese),45.0,50.0,0,1,0,0,0,0,0,0,0,2,2,50.0,Moderate Support
+STU-1694,Language (Portuguese),50.0,55.0,2,4,0,0,0,0,1,1,1,1,4,60.0,Moderate Support
+STU-1695,Language (Portuguese),50.0,60.0,8,2,0,0,1,1,1,0,1,2,2,60.0,Moderate Support
+STU-1696,Language (Portuguese),75.0,75.0,2,2,0,0,1,0,0,1,1,1,1,75.0,On Track
+STU-1697,Language (Portuguese),50.0,50.0,2,2,0,0,1,0,0,1,1,1,3,55.0,Moderate Support
+STU-1698,Language (Portuguese),50.0,55.0,2,3,0,0,0,0,1,1,0,1,3,60.0,Moderate Support
+STU-1699,Language (Portuguese),75.0,60.0,2,3,0,0,0,0,1,1,0,1,2,65.0,Moderate Support
+STU-1700,Language (Portuguese),55.0,60.0,0,3,0,0,1,0,1,1,1,1,3,65.0,Moderate Support
+STU-1701,Language (Portuguese),40.0,40.0,8,1,0,0,0,0,0,0,1,2,4,45.0,High Risk
+STU-1702,Language (Portuguese),75.0,80.0,6,2,0,0,1,0,1,1,1,2,2,80.0,On Track
+STU-1703,Language (Portuguese),55.0,55.0,0,2,0,0,0,0,1,1,1,1,4,70.0,On Track
+STU-1704,Language (Portuguese),50.0,55.0,8,2,0,0,0,0,1,1,1,2,3,60.0,Moderate Support
+STU-1705,Language (Portuguese),50.0,60.0,4,2,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1706,Language (Portuguese),40.0,45.0,12,2,0,0,1,0,0,0,1,2,3,50.0,Moderate Support
+STU-1707,Language (Portuguese),55.0,60.0,16,2,0,0,1,0,1,1,1,1,3,60.0,Moderate Support
+STU-1708,Language (Portuguese),80.0,80.0,10,4,0,0,1,0,1,1,1,1,5,80.0,On Track
+STU-1709,Language (Portuguese),65.0,65.0,2,2,0,0,1,0,0,1,0,2,4,65.0,Moderate Support
+STU-1710,Language (Portuguese),80.0,85.0,2,2,0,0,1,0,1,1,0,1,5,90.0,On Track
+STU-1711,Language (Portuguese),70.0,70.0,8,2,0,0,1,0,0,1,1,1,2,75.0,On Track
+STU-1712,Language (Portuguese),75.0,80.0,6,2,0,0,1,0,0,1,1,2,3,80.0,On Track
+STU-1713,Language (Portuguese),60.0,60.0,6,2,0,1,1,0,0,1,1,2,4,60.0,Moderate Support
+STU-1714,Language (Portuguese),60.0,45.0,15,2,0,0,0,0,0,0,1,2,1,50.0,Moderate Support
+STU-1715,Language (Portuguese),55.0,60.0,6,1,0,0,0,0,1,1,1,2,2,60.0,Moderate Support
+STU-1716,Language (Portuguese),70.0,60.0,2,2,1,1,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1717,Language (Portuguese),65.0,75.0,8,3,0,0,1,0,0,1,1,3,2,75.0,On Track
+STU-1718,Language (Portuguese),45.0,40.0,0,2,1,1,1,0,0,0,1,1,3,50.0,Moderate Support
+STU-1719,Language (Portuguese),50.0,50.0,0,1,0,0,0,0,1,1,1,2,2,50.0,Moderate Support
+STU-1720,Language (Portuguese),50.0,50.0,10,1,0,0,0,0,0,0,1,2,4,55.0,Moderate Support
+STU-1721,Language (Portuguese),55.0,55.0,22,1,0,0,0,0,1,1,1,2,5,50.0,Moderate Support
+STU-1722,Language (Portuguese),65.0,65.0,18,1,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1723,Language (Portuguese),85.0,85.0,2,4,0,0,1,0,1,1,0,2,2,90.0,On Track
+STU-1724,Language (Portuguese),60.0,65.0,0,2,0,1,0,0,1,1,1,2,4,65.0,Moderate Support
+STU-1725,Language (Portuguese),60.0,60.0,12,2,0,0,1,0,0,1,1,1,4,70.0,On Track
+STU-1726,Language (Portuguese),60.0,65.0,10,2,0,0,0,0,1,1,1,2,3,70.0,On Track
+STU-1727,Language (Portuguese),60.0,60.0,0,2,0,0,0,0,0,1,1,1,3,60.0,Moderate Support
+STU-1728,Language (Portuguese),90.0,90.0,0,3,0,0,1,0,0,1,1,1,3,90.0,On Track
+STU-1729,Language (Portuguese),65.0,65.0,0,3,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1730,Language (Portuguese),70.0,75.0,0,3,0,0,0,0,1,1,1,1,2,75.0,On Track
+STU-1731,Language (Portuguese),85.0,85.0,0,2,0,0,1,0,1,1,1,1,4,85.0,On Track
+STU-1732,Language (Portuguese),75.0,80.0,2,2,0,0,1,0,1,1,1,1,3,80.0,On Track
+STU-1733,Language (Portuguese),85.0,90.0,0,3,0,0,1,0,0,1,1,1,2,90.0,On Track
+STU-1734,Language (Portuguese),90.0,95.0,0,4,0,0,1,0,0,1,0,2,1,95.0,On Track
+STU-1735,Language (Portuguese),70.0,75.0,0,3,0,0,1,0,1,1,1,2,4,75.0,On Track
+STU-1736,Language (Portuguese),70.0,75.0,0,1,0,0,1,0,0,1,1,1,4,75.0,On Track
+STU-1737,Language (Portuguese),70.0,65.0,2,2,0,0,1,0,1,1,1,2,3,65.0,Moderate Support
+STU-1738,Language (Portuguese),65.0,70.0,0,2,0,0,1,0,0,1,1,2,4,70.0,On Track
+STU-1739,Language (Portuguese),80.0,85.0,0,4,0,0,1,0,0,1,1,1,3,85.0,On Track
+STU-1740,Language (Portuguese),90.0,90.0,0,1,0,0,1,0,0,1,1,1,4,85.0,On Track
+STU-1741,Language (Portuguese),70.0,75.0,0,2,0,0,1,1,0,1,1,1,2,75.0,On Track
+STU-1742,Language (Portuguese),60.0,65.0,0,1,0,0,0,0,0,1,1,2,1,65.0,Moderate Support
+STU-1743,Language (Portuguese),35.0,35.0,0,3,0,0,1,0,1,1,1,2,3,40.0,High Risk
+STU-1744,Language (Portuguese),80.0,80.0,0,3,0,0,1,0,0,1,1,2,3,80.0,On Track
+STU-1745,Language (Portuguese),90.0,90.0,0,4,0,0,1,0,1,1,1,1,2,90.0,On Track
+STU-1746,Language (Portuguese),45.0,50.0,0,3,1,0,0,0,1,1,1,2,3,55.0,Moderate Support
+STU-1747,Language (Portuguese),70.0,75.0,0,1,2,0,0,0,1,1,0,1,5,75.0,On Track
+STU-1748,Language (Portuguese),50.0,50.0,0,2,0,0,0,0,1,1,0,1,5,55.0,Moderate Support
+STU-1749,Language (Portuguese),50.0,50.0,2,2,0,1,1,0,0,1,0,1,4,55.0,Moderate Support
+STU-1750,Language (Portuguese),60.0,60.0,2,2,0,0,1,0,1,1,1,2,3,75.0,On Track
+STU-1751,Language (Portuguese),55.0,60.0,2,2,0,0,0,0,1,1,1,2,2,70.0,On Track
+STU-1752,Language (Portuguese),75.0,80.0,2,1,0,0,0,0,1,1,1,1,4,85.0,On Track
+STU-1753,Language (Portuguese),70.0,75.0,2,3,0,0,1,0,1,1,1,1,3,85.0,On Track
+STU-1754,Language (Portuguese),60.0,60.0,8,1,0,0,1,0,0,1,1,2,2,75.0,On Track
+STU-1755,Language (Portuguese),75.0,75.0,2,3,0,0,1,0,1,1,1,1,3,85.0,On Track
+STU-1756,Language (Portuguese),55.0,60.0,8,2,0,0,1,0,0,1,1,1,1,70.0,On Track
+STU-1757,Language (Portuguese),55.0,50.0,9,2,0,0,1,0,1,1,1,2,4,50.0,Moderate Support
+STU-1758,Language (Portuguese),60.0,55.0,0,2,0,0,1,0,0,1,1,1,4,65.0,Moderate Support
+STU-1759,Language (Portuguese),55.0,60.0,4,1,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1760,Language (Portuguese),70.0,75.0,2,1,0,0,0,0,1,1,1,1,3,85.0,On Track
+STU-1761,Language (Portuguese),75.0,70.0,14,2,0,0,1,0,0,1,1,1,2,85.0,On Track
+STU-1762,Language (Portuguese),60.0,60.0,0,2,0,1,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1763,Language (Portuguese),55.0,60.0,2,2,0,0,0,0,1,1,1,1,2,70.0,On Track
+STU-1764,Language (Portuguese),40.0,45.0,2,1,0,0,1,0,0,1,1,1,2,55.0,Moderate Support
+STU-1765,Language (Portuguese),50.0,50.0,12,3,0,0,0,0,1,0,0,3,5,55.0,Moderate Support
+STU-1766,Language (Portuguese),40.0,40.0,2,2,2,0,1,0,0,1,1,3,3,45.0,High Risk
+STU-1767,Language (Portuguese),50.0,50.0,2,1,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1768,Language (Portuguese),70.0,65.0,4,2,0,0,1,0,0,1,0,1,2,65.0,Moderate Support
+STU-1769,Language (Portuguese),55.0,55.0,0,3,0,0,1,0,1,1,1,1,3,50.0,Moderate Support
+STU-1770,Language (Portuguese),85.0,90.0,0,3,0,0,1,0,0,1,1,1,4,85.0,On Track
+STU-1771,Language (Portuguese),70.0,70.0,0,3,0,0,0,0,0,1,1,2,3,75.0,On Track
+STU-1772,Language (Portuguese),70.0,70.0,0,3,0,0,0,0,1,1,1,2,5,70.0,On Track
+STU-1773,Language (Portuguese),65.0,70.0,0,3,0,0,0,0,1,1,1,1,3,65.0,Moderate Support
+STU-1774,Language (Portuguese),85.0,90.0,0,1,0,0,0,0,1,1,1,1,3,85.0,On Track
+STU-1775,Language (Portuguese),55.0,50.0,2,1,0,0,1,0,0,1,1,4,4,50.0,Moderate Support
+STU-1776,Language (Portuguese),65.0,60.0,0,3,0,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1777,Language (Portuguese),75.0,70.0,4,3,0,0,1,0,0,1,1,2,3,75.0,On Track
+STU-1778,Language (Portuguese),55.0,60.0,2,1,0,0,1,1,1,1,1,1,2,55.0,Moderate Support
+STU-1779,Language (Portuguese),55.0,55.0,0,4,0,0,1,1,1,1,1,1,5,60.0,Moderate Support
+STU-1780,Language (Portuguese),55.0,50.0,0,1,0,0,1,0,0,1,0,1,3,50.0,Moderate Support
+STU-1781,Language (Portuguese),50.0,45.0,2,2,0,0,0,0,1,1,0,4,2,50.0,Moderate Support
+STU-1782,Language (Portuguese),75.0,75.0,0,3,0,0,1,0,0,1,1,1,4,75.0,On Track
+STU-1783,Language (Portuguese),75.0,70.0,6,1,0,0,0,0,0,1,1,1,4,75.0,On Track
+STU-1784,Language (Portuguese),50.0,55.0,8,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1785,Language (Portuguese),50.0,45.0,0,2,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1786,Language (Portuguese),70.0,65.0,6,4,0,0,0,0,1,1,0,2,4,70.0,On Track
+STU-1787,Language (Portuguese),55.0,65.0,8,3,0,0,0,0,0,1,1,1,4,70.0,On Track
+STU-1788,Language (Portuguese),60.0,65.0,0,2,0,0,1,0,0,1,1,1,3,75.0,On Track
+STU-1789,Language (Portuguese),70.0,70.0,4,4,0,0,1,0,0,1,1,1,3,75.0,On Track
+STU-1790,Language (Portuguese),70.0,70.0,0,2,0,0,1,0,0,1,1,1,3,80.0,On Track
+STU-1791,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,1,1,1,1,3,65.0,Moderate Support
+STU-1792,Language (Portuguese),80.0,80.0,6,2,0,0,0,0,1,1,1,1,3,85.0,On Track
+STU-1793,Language (Portuguese),50.0,60.0,18,2,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1794,Language (Portuguese),55.0,60.0,0,3,0,0,1,0,0,1,1,1,3,70.0,On Track
+STU-1795,Language (Portuguese),70.0,80.0,4,3,0,0,0,0,0,1,1,1,4,85.0,On Track
+STU-1796,Language (Portuguese),75.0,70.0,4,3,0,0,0,0,0,1,1,1,3,85.0,On Track
+STU-1797,Language (Portuguese),70.0,65.0,0,3,0,0,1,0,0,1,1,1,4,70.0,On Track
+STU-1798,Language (Portuguese),55.0,60.0,0,3,0,0,1,0,1,1,1,1,4,65.0,Moderate Support
+STU-1799,Language (Portuguese),60.0,75.0,10,2,0,0,1,0,1,1,1,2,3,75.0,On Track
+STU-1800,Language (Portuguese),60.0,80.0,4,2,0,0,1,0,1,1,1,1,3,80.0,On Track
+STU-1801,Language (Portuguese),50.0,55.0,16,1,1,0,0,0,0,0,1,2,2,55.0,Moderate Support
+STU-1802,Language (Portuguese),50.0,65.0,6,1,1,0,1,1,0,1,1,1,1,65.0,Moderate Support
+STU-1803,Language (Portuguese),45.0,60.0,0,3,2,0,0,1,1,1,1,1,3,60.0,Moderate Support
+STU-1804,Language (Portuguese),45.0,55.0,11,2,0,0,1,0,1,0,1,1,4,60.0,Moderate Support
+STU-1805,Language (Portuguese),65.0,70.0,9,2,0,0,0,0,1,1,1,1,3,75.0,On Track
+STU-1806,Language (Portuguese),65.0,85.0,0,2,0,0,1,0,1,1,1,1,3,85.0,On Track
+STU-1807,Language (Portuguese),60.0,75.0,2,3,0,0,1,0,0,1,1,1,4,75.0,On Track
+STU-1808,Language (Portuguese),70.0,85.0,0,2,0,0,1,0,1,1,1,1,2,85.0,On Track
+STU-1809,Language (Portuguese),45.0,50.0,21,2,2,0,1,0,1,0,1,2,3,50.0,Moderate Support
+STU-1810,Language (Portuguese),55.0,75.0,8,3,0,0,0,0,0,1,1,2,2,75.0,On Track
+STU-1811,Language (Portuguese),45.0,50.0,5,1,1,0,1,0,0,1,1,1,2,55.0,Moderate Support
+STU-1812,Language (Portuguese),80.0,90.0,10,2,0,0,1,0,0,1,1,1,4,90.0,On Track
+STU-1813,Language (Portuguese),70.0,85.0,5,3,0,0,1,0,0,1,1,1,3,85.0,On Track
+STU-1814,Language (Portuguese),65.0,70.0,13,1,0,0,0,0,0,1,1,1,1,70.0,On Track
+STU-1815,Language (Portuguese),35.0,55.0,10,1,0,0,0,0,0,1,1,1,3,55.0,Moderate Support
+STU-1816,Language (Portuguese),70.0,85.0,10,2,0,0,1,0,0,1,1,2,1,85.0,On Track
+STU-1817,Language (Portuguese),40.0,50.0,5,1,1,1,0,0,0,1,1,2,3,50.0,Moderate Support
+STU-1818,Language (Portuguese),50.0,65.0,4,2,0,0,1,0,1,1,1,1,1,65.0,Moderate Support
+STU-1819,Language (Portuguese),50.0,55.0,11,1,0,0,1,0,0,0,1,2,3,55.0,Moderate Support
+STU-1820,Language (Portuguese),60.0,60.0,0,2,0,0,1,0,1,1,1,2,4,60.0,Moderate Support
+STU-1821,Language (Portuguese),50.0,50.0,6,1,1,0,1,0,0,1,0,1,1,50.0,Moderate Support
+STU-1822,Language (Portuguese),50.0,50.0,4,1,0,0,1,0,0,1,1,2,4,55.0,Moderate Support
+STU-1823,Language (Portuguese),80.0,85.0,0,2,0,0,0,0,0,1,0,2,5,85.0,On Track
+STU-1824,Language (Portuguese),30.0,40.0,0,1,0,0,0,0,0,0,0,2,3,45.0,High Risk
+STU-1825,Language (Portuguese),50.0,55.0,5,2,0,0,1,0,0,1,0,1,3,55.0,Moderate Support
+STU-1826,Language (Portuguese),50.0,55.0,0,3,0,1,0,0,0,1,1,1,4,55.0,Moderate Support
+STU-1827,Language (Portuguese),50.0,50.0,0,2,1,0,0,0,0,1,0,1,5,50.0,Moderate Support
+STU-1828,Language (Portuguese),30.0,30.0,0,1,1,0,1,0,0,0,1,1,4,35.0,High Risk
+STU-1829,Language (Portuguese),65.0,70.0,0,1,0,0,0,0,0,1,1,2,5,70.0,On Track
+STU-1830,Language (Portuguese),50.0,45.0,4,4,0,0,0,0,1,0,0,2,2,55.0,Moderate Support
+STU-1831,Language (Portuguese),50.0,50.0,0,2,0,0,1,0,0,1,1,2,4,50.0,Moderate Support
+STU-1832,Language (Portuguese),30.0,35.0,4,1,1,0,1,0,0,1,1,2,4,40.0,High Risk
+STU-1833,Language (Portuguese),60.0,55.0,0,1,0,0,1,0,1,1,0,2,2,60.0,Moderate Support
+STU-1834,Language (Portuguese),50.0,55.0,2,1,0,0,1,0,0,1,1,2,5,60.0,Moderate Support
+STU-1835,Language (Portuguese),70.0,80.0,0,1,0,0,0,0,0,1,1,2,1,80.0,On Track
+STU-1836,Language (Portuguese),35.0,0.0,0,2,0,0,1,0,1,1,0,2,4,0.0,High Risk
+STU-1837,Language (Portuguese),40.0,45.0,4,2,0,0,0,1,0,1,1,1,4,45.0,High Risk
+STU-1838,Language (Portuguese),60.0,65.0,0,2,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1839,Language (Portuguese),35.0,45.0,7,2,0,0,1,0,1,1,1,1,3,40.0,High Risk
+STU-1840,Language (Portuguese),45.0,50.0,4,2,0,0,0,0,0,1,0,3,4,55.0,Moderate Support
+STU-1841,Language (Portuguese),35.0,45.0,8,2,0,0,1,0,1,1,0,4,4,45.0,High Risk
+STU-1842,Language (Portuguese),55.0,55.0,0,2,0,0,1,0,1,1,1,1,3,55.0,Moderate Support
+STU-1843,Language (Portuguese),40.0,50.0,8,1,0,0,0,0,1,0,0,3,5,45.0,High Risk
+STU-1844,Language (Portuguese),80.0,80.0,6,3,0,0,0,0,1,1,1,2,2,85.0,On Track
+STU-1845,Language (Portuguese),55.0,65.0,3,1,0,0,0,0,0,1,0,2,1,65.0,Moderate Support
+STU-1846,Language (Portuguese),75.0,75.0,2,2,0,0,1,0,0,1,1,3,5,75.0,On Track
+STU-1847,Language (Portuguese),50.0,55.0,0,2,0,0,0,0,0,1,0,2,3,55.0,Moderate Support
+STU-1848,Language (Portuguese),45.0,50.0,4,2,0,0,1,0,0,1,1,3,4,55.0,Moderate Support
+STU-1849,Language (Portuguese),50.0,40.0,0,3,1,0,1,0,0,1,0,1,3,40.0,High Risk
+STU-1850,Language (Portuguese),45.0,40.0,3,3,1,0,1,0,0,1,0,1,3,40.0,High Risk
+STU-1851,Language (Portuguese),45.0,50.0,0,2,0,1,1,0,0,1,1,1,4,45.0,High Risk
+STU-1852,Language (Portuguese),65.0,70.0,0,2,0,0,1,0,0,1,0,1,4,75.0,On Track
+STU-1853,Language (Portuguese),50.0,55.0,4,1,0,0,1,0,1,1,1,1,5,55.0,Moderate Support
+STU-1854,Language (Portuguese),65.0,50.0,0,4,0,0,1,0,0,1,1,4,3,65.0,Moderate Support
+STU-1855,Language (Portuguese),50.0,45.0,2,3,0,1,1,0,0,1,0,4,4,50.0,Moderate Support
+STU-1856,Language (Portuguese),55.0,50.0,1,2,0,0,1,0,1,1,1,2,3,55.0,Moderate Support
+STU-1857,Language (Portuguese),65.0,60.0,0,1,0,0,0,0,1,1,1,2,2,70.0,On Track
+STU-1858,Language (Portuguese),65.0,70.0,0,2,0,0,1,0,0,1,0,3,2,70.0,On Track
+STU-1859,Language (Portuguese),70.0,55.0,2,3,0,1,1,0,0,1,0,1,4,60.0,Moderate Support
+STU-1860,Language (Portuguese),55.0,55.0,6,1,0,0,0,0,1,1,0,2,4,55.0,Moderate Support
+STU-1861,Language (Portuguese),45.0,40.0,9,2,1,0,1,0,1,1,1,1,4,40.0,High Risk
+STU-1862,Language (Portuguese),50.0,45.0,0,1,0,0,1,0,0,1,0,2,2,55.0,Moderate Support
+STU-1863,Language (Portuguese),70.0,65.0,1,2,0,0,1,0,1,1,1,3,3,70.0,On Track
+STU-1864,Language (Portuguese),65.0,60.0,1,1,0,0,0,0,0,1,0,3,3,65.0,Moderate Support
+STU-1865,Language (Portuguese),65.0,60.0,0,2,0,0,1,0,1,1,0,1,3,65.0,Moderate Support
+STU-1866,Language (Portuguese),65.0,60.0,4,2,0,0,1,0,0,1,1,1,5,60.0,Moderate Support
+STU-1867,Language (Portuguese),60.0,55.0,2,2,1,0,1,0,1,1,0,2,4,60.0,Moderate Support
+STU-1868,Language (Portuguese),70.0,70.0,0,1,0,0,1,0,1,1,0,3,3,80.0,On Track
+STU-1869,Language (Portuguese),50.0,40.0,4,1,0,0,1,0,1,1,1,2,4,50.0,Moderate Support
+STU-1870,Language (Portuguese),50.0,55.0,2,1,0,0,1,0,1,1,1,3,2,55.0,Moderate Support
+STU-1871,Language (Portuguese),60.0,65.0,0,3,0,0,1,0,1,1,0,2,3,70.0,On Track
+STU-1872,Language (Portuguese),50.0,40.0,2,1,0,0,1,0,0,1,1,1,4,40.0,High Risk
+STU-1873,Language (Portuguese),60.0,50.0,11,1,0,0,1,0,1,1,1,2,3,55.0,Moderate Support
+STU-1874,Language (Portuguese),35.0,35.0,0,2,3,1,1,0,0,1,0,2,4,40.0,High Risk
+STU-1875,Language (Portuguese),45.0,45.0,4,1,0,0,1,0,1,0,0,1,5,50.0,Moderate Support
+STU-1876,Language (Portuguese),45.0,45.0,0,1,1,0,0,0,0,0,1,1,4,50.0,Moderate Support
+STU-1877,Language (Portuguese),45.0,50.0,2,1,0,0,1,0,1,0,0,3,5,55.0,Moderate Support
+STU-1878,Language (Portuguese),45.0,50.0,0,1,0,0,1,0,0,0,0,2,2,45.0,High Risk
+STU-1879,Language (Portuguese),45.0,50.0,1,2,0,0,1,0,0,0,1,3,4,55.0,Moderate Support
+STU-1880,Language (Portuguese),35.0,35.0,6,1,0,0,1,0,0,0,0,1,3,40.0,High Risk
+STU-1881,Language (Portuguese),55.0,50.0,0,2,0,0,1,0,0,1,1,2,3,55.0,Moderate Support
+STU-1882,Language (Portuguese),45.0,50.0,1,1,1,0,1,1,1,1,1,1,4,50.0,Moderate Support
+STU-1883,Language (Portuguese),35.0,45.0,6,3,2,0,1,0,0,0,0,2,3,50.0,Moderate Support
+STU-1884,Language (Portuguese),35.0,45.0,6,3,1,0,0,0,1,0,0,1,3,45.0,High Risk
+STU-1885,Language (Portuguese),40.0,45.0,0,1,1,0,0,0,1,0,1,2,4,50.0,Moderate Support
+STU-1886,Language (Portuguese),45.0,55.0,4,1,1,0,0,0,0,0,1,2,2,50.0,Moderate Support
+STU-1887,Language (Portuguese),35.0,40.0,12,2,1,0,1,0,0,1,1,2,1,45.0,High Risk
+STU-1888,Language (Portuguese),40.0,50.0,2,2,0,0,0,0,0,1,0,1,3,50.0,Moderate Support
+STU-1889,Language (Portuguese),45.0,45.0,5,1,0,0,0,0,1,1,0,2,4,50.0,Moderate Support
+STU-1890,Language (Portuguese),40.0,45.0,0,2,0,0,0,0,1,0,1,1,4,45.0,High Risk
+STU-1891,Language (Portuguese),70.0,65.0,0,1,0,0,0,0,1,0,1,1,5,65.0,Moderate Support
+STU-1892,Language (Portuguese),70.0,70.0,2,1,0,0,1,0,1,1,1,1,4,70.0,On Track
+STU-1893,Language (Portuguese),50.0,55.0,0,4,1,0,1,1,1,1,0,2,4,50.0,Moderate Support
+STU-1894,Language (Portuguese),70.0,65.0,0,2,0,0,1,0,1,1,1,1,3,70.0,On Track
+STU-1895,Language (Portuguese),85.0,80.0,0,1,0,0,1,1,1,1,0,1,2,80.0,On Track
+STU-1896,Language (Portuguese),30.0,35.0,12,1,1,0,1,0,1,0,1,1,3,35.0,High Risk
+STU-1897,Language (Portuguese),70.0,60.0,8,1,0,0,0,0,1,1,1,1,2,65.0,Moderate Support
+STU-1898,Language (Portuguese),50.0,40.0,2,4,1,0,1,0,0,1,0,3,3,45.0,High Risk
+STU-1899,Language (Portuguese),70.0,70.0,0,4,0,1,1,0,1,1,1,1,2,70.0,On Track
+STU-1900,Language (Portuguese),60.0,65.0,0,3,0,0,0,0,0,1,1,1,4,65.0,Moderate Support
+STU-1901,Language (Portuguese),55.0,55.0,0,1,0,0,1,0,1,1,1,2,4,55.0,Moderate Support
+STU-1902,Language (Portuguese),55.0,45.0,8,2,1,0,0,0,1,1,1,2,3,50.0,Moderate Support
+STU-1903,Language (Portuguese),55.0,55.0,0,3,0,0,1,0,0,1,0,1,3,50.0,Moderate Support
+STU-1904,Language (Portuguese),50.0,45.0,0,1,1,0,1,0,0,1,1,3,4,45.0,High Risk
+STU-1905,Language (Portuguese),80.0,85.0,0,2,0,0,1,0,0,1,0,3,3,90.0,On Track
+STU-1906,Language (Portuguese),75.0,85.0,0,2,0,0,1,0,1,1,0,2,3,85.0,On Track
+STU-1907,Language (Portuguese),55.0,45.0,1,2,0,0,0,0,0,1,1,2,4,50.0,Moderate Support
+STU-1908,Language (Portuguese),35.0,35.0,9,2,1,0,1,0,0,1,1,1,3,35.0,High Risk
+STU-1909,Language (Portuguese),40.0,30.0,0,1,0,0,0,0,1,1,1,1,1,40.0,High Risk
+STU-1910,Language (Portuguese),35.0,30.0,2,1,0,0,0,0,0,1,1,1,1,35.0,High Risk
+STU-1911,Language (Portuguese),45.0,40.0,8,2,0,1,0,0,0,1,0,2,3,50.0,Moderate Support
+STU-1912,Language (Portuguese),70.0,80.0,0,2,0,0,0,0,1,1,1,1,3,80.0,On Track
+STU-1913,Language (Portuguese),70.0,70.0,0,1,0,0,0,0,1,1,1,2,4,75.0,On Track
+STU-1914,Language (Portuguese),40.0,25.0,8,2,1,0,1,0,0,1,1,1,3,40.0,High Risk
+STU-1915,Language (Portuguese),40.0,35.0,0,2,0,0,0,0,1,1,1,2,2,0.0,High Risk
+STU-1916,Language (Portuguese),30.0,40.0,6,2,0,0,1,0,0,1,1,3,3,40.0,High Risk
+STU-1917,Language (Portuguese),40.0,50.0,0,2,0,0,1,0,1,1,1,2,3,50.0,Moderate Support
+STU-1918,Language (Portuguese),40.0,40.0,4,2,0,0,1,0,0,1,1,1,3,40.0,High Risk
+STU-1919,Language (Portuguese),25.0,30.0,2,4,0,0,1,0,1,0,1,1,5,30.0,High Risk
+STU-1920,Language (Portuguese),35.0,45.0,2,2,0,0,1,0,0,1,0,3,2,40.0,High Risk
+STU-1921,Language (Portuguese),75.0,70.0,0,3,0,0,1,0,0,1,1,1,4,80.0,On Track
+STU-1922,Language (Portuguese),65.0,70.0,1,1,0,0,0,0,0,1,1,1,2,70.0,On Track
+STU-1923,Language (Portuguese),50.0,45.0,0,3,0,0,0,0,0,1,0,4,1,50.0,Moderate Support
+STU-1924,Language (Portuguese),45.0,45.0,5,1,0,0,1,1,0,1,1,1,1,45.0,High Risk
+STU-1925,Language (Portuguese),55.0,55.0,1,1,0,0,1,0,0,1,0,2,1,55.0,Moderate Support
+STU-1926,Language (Portuguese),35.0,50.0,8,1,0,0,1,0,1,1,1,1,1,45.0,High Risk
+STU-1927,Language (Portuguese),50.0,50.0,0,2,0,0,0,0,0,1,1,3,1,50.0,Moderate Support
+STU-1928,Language (Portuguese),45.0,35.0,2,2,0,0,0,0,0,1,1,2,2,40.0,High Risk
+STU-1929,Language (Portuguese),70.0,75.0,0,2,0,0,0,0,0,1,1,1,2,80.0,On Track
+STU-1930,Language (Portuguese),55.0,60.0,0,1,0,0,1,0,0,1,1,1,1,60.0,Moderate Support
+STU-1931,Language (Portuguese),45.0,55.0,11,2,0,0,1,0,1,1,0,3,5,50.0,Moderate Support
+STU-1932,Language (Portuguese),65.0,70.0,8,4,0,0,1,0,1,1,0,3,4,70.0,On Track
+STU-1933,Language (Portuguese),60.0,65.0,11,1,0,0,0,0,1,1,1,1,3,60.0,Moderate Support
+STU-1934,Language (Portuguese),55.0,55.0,2,3,0,0,1,0,0,1,0,1,3,55.0,Moderate Support
+STU-1935,Language (Portuguese),45.0,50.0,8,2,0,0,1,0,1,1,1,2,2,50.0,Moderate Support
+STU-1936,Language (Portuguese),45.0,55.0,5,1,0,0,0,0,0,1,0,2,3,55.0,Moderate Support
+STU-1937,Language (Portuguese),55.0,45.0,0,2,0,1,0,1,0,1,0,2,1,55.0,Moderate Support
+STU-1938,Language (Portuguese),50.0,55.0,1,3,0,0,1,0,0,1,1,2,3,60.0,Moderate Support
+STU-1939,Language (Portuguese),45.0,45.0,2,1,3,0,0,0,1,1,1,3,3,40.0,High Risk
+STU-1940,Language (Portuguese),60.0,55.0,2,1,0,0,0,0,1,1,0,2,1,60.0,Moderate Support
+STU-1941,Language (Portuguese),40.0,45.0,8,2,1,0,1,0,1,1,1,1,4,40.0,High Risk
+STU-1942,Language (Portuguese),65.0,75.0,0,2,0,0,1,0,0,1,1,1,2,80.0,On Track
+STU-1943,Language (Portuguese),50.0,55.0,0,1,0,0,0,0,0,1,1,1,1,55.0,Moderate Support
+STU-1944,Language (Portuguese),55.0,50.0,2,2,0,0,0,0,1,1,1,1,5,55.0,Moderate Support
+STU-1945,Language (Portuguese),85.0,90.0,0,2,0,1,1,0,0,1,1,2,3,90.0,On Track
+STU-1946,Language (Portuguese),60.0,65.0,0,2,0,0,1,0,0,1,1,2,1,65.0,Moderate Support
+STU-1947,Language (Portuguese),65.0,70.0,0,2,0,0,1,1,0,1,1,2,1,65.0,Moderate Support
+STU-1948,Language (Portuguese),45.0,45.0,2,2,2,0,1,0,1,0,1,1,4,50.0,Moderate Support
+STU-1949,Language (Portuguese),55.0,55.0,4,1,0,0,0,0,0,1,0,1,1,60.0,Moderate Support
+STU-1950,Language (Portuguese),50.0,55.0,3,1,0,0,1,0,1,0,1,2,5,50.0,Moderate Support
+STU-1951,Language (Portuguese),65.0,70.0,5,3,0,1,1,0,0,1,1,1,3,65.0,Moderate Support
+STU-1952,Language (Portuguese),45.0,50.0,4,1,0,0,0,0,0,1,0,1,4,55.0,Moderate Support
+STU-1953,Language (Portuguese),35.0,45.0,2,2,3,0,1,0,1,1,1,2,4,50.0,Moderate Support
+STU-1954,Language (Portuguese),40.0,65.0,0,1,0,0,0,0,1,0,0,2,5,50.0,Moderate Support
+STU-1955,Language (Portuguese),60.0,60.0,0,1,1,1,1,0,0,1,0,3,3,65.0,Moderate Support
+STU-1956,Language (Portuguese),50.0,45.0,0,1,0,0,1,0,1,1,1,2,5,50.0,Moderate Support
+STU-1957,Language (Portuguese),50.0,45.0,6,2,0,0,1,0,1,1,0,2,3,50.0,Moderate Support
+STU-1958,Language (Portuguese),55.0,65.0,0,2,0,0,0,0,1,1,0,1,4,60.0,Moderate Support
+STU-1959,Language (Portuguese),35.0,0.0,0,1,1,0,0,0,1,1,0,1,2,0.0,High Risk
+STU-1960,Language (Portuguese),55.0,45.0,2,1,0,0,0,0,0,1,1,2,5,50.0,Moderate Support
+STU-1961,Language (Portuguese),50.0,50.0,0,1,0,0,0,0,1,1,1,2,5,45.0,High Risk
+STU-1962,Language (Portuguese),45.0,35.0,2,1,1,0,1,0,0,0,1,2,3,45.0,High Risk
+STU-1963,Language (Portuguese),20.0,0.0,0,1,1,0,0,0,0,0,1,1,3,0.0,High Risk
+STU-1964,Language (Portuguese),30.0,55.0,4,1,3,0,0,0,1,1,0,2,2,45.0,High Risk
+STU-1965,Language (Portuguese),20.0,40.0,9,2,2,0,1,0,1,0,1,1,4,40.0,High Risk
+STU-1966,Language (Portuguese),35.0,40.0,6,1,0,0,1,0,1,1,1,2,4,40.0,High Risk
+STU-1967,Language (Portuguese),40.0,45.0,4,1,3,0,0,0,1,0,1,2,4,45.0,High Risk
+STU-1968,Language (Portuguese),25.0,25.0,8,2,2,0,1,0,1,1,0,2,5,35.0,High Risk
+STU-1969,Language (Portuguese),35.0,45.0,9,1,0,0,1,0,1,1,0,1,3,50.0,Moderate Support
+STU-1970,Language (Portuguese),40.0,55.0,12,1,1,0,1,0,0,0,1,2,4,50.0,Moderate Support
+STU-1971,Language (Portuguese),50.0,55.0,8,1,0,0,1,0,0,1,1,1,4,50.0,Moderate Support
+STU-1972,Language (Portuguese),45.0,50.0,8,1,0,0,1,0,0,1,1,2,5,55.0,Moderate Support
+STU-1973,Language (Portuguese),50.0,45.0,8,2,1,0,0,0,0,1,1,3,4,55.0,Moderate Support
+STU-1974,Language (Portuguese),40.0,45.0,4,2,1,0,1,0,0,1,1,2,5,50.0,Moderate Support
+STU-1975,Language (Portuguese),45.0,50.0,0,1,0,0,0,0,0,0,1,1,3,45.0,High Risk
+STU-1976,Language (Portuguese),40.0,45.0,4,1,1,0,1,0,0,1,1,3,4,50.0,Moderate Support
+STU-1977,Language (Portuguese),30.0,40.0,2,2,2,0,1,0,0,1,0,2,3,40.0,High Risk
+STU-1978,Language (Portuguese),30.0,40.0,0,1,0,0,1,0,0,0,0,1,4,35.0,High Risk
+STU-1979,Language (Portuguese),40.0,30.0,0,1,1,0,0,0,0,0,1,2,5,0.0,High Risk
+STU-1980,Language (Portuguese),50.0,55.0,0,1,0,0,1,0,0,1,1,2,4,55.0,Moderate Support
+STU-1981,Language (Portuguese),40.0,35.0,5,3,0,0,1,1,0,0,0,2,2,40.0,High Risk
+STU-1982,Language (Portuguese),40.0,40.0,0,2,0,1,1,0,1,1,1,1,5,0.0,High Risk
+STU-1983,Language (Portuguese),35.0,30.0,3,2,1,0,1,0,1,1,1,1,3,40.0,High Risk
+STU-1984,Language (Portuguese),40.0,50.0,0,1,0,0,1,0,0,1,0,1,2,45.0,High Risk
+STU-1985,Language (Portuguese),35.0,50.0,0,1,0,0,0,0,0,1,1,1,5,50.0,Moderate Support
+STU-1986,Language (Portuguese),35.0,40.0,3,2,2,0,0,0,1,1,0,3,4,35.0,High Risk
+STU-1987,Language (Portuguese),60.0,65.0,2,2,0,0,0,0,1,1,1,2,3,70.0,On Track
+STU-1988,Language (Portuguese),55.0,60.0,0,1,0,0,1,0,0,1,1,2,4,65.0,Moderate Support
+STU-1989,Language (Portuguese),60.0,65.0,0,2,0,0,0,0,0,1,1,2,4,70.0,On Track
+STU-1990,Language (Portuguese),90.0,90.0,0,2,0,0,0,0,1,1,1,2,3,90.0,On Track
+STU-1991,Language (Portuguese),85.0,85.0,3,1,0,0,1,0,1,1,1,1,4,85.0,On Track
+STU-1992,Language (Portuguese),85.0,90.0,0,2,0,0,1,0,0,1,1,2,3,90.0,On Track
+STU-1993,Language (Portuguese),45.0,0.0,0,2,1,0,0,0,1,1,0,3,3,0.0,High Risk
+STU-1994,Language (Portuguese),50.0,55.0,8,1,0,0,1,0,0,1,0,2,1,55.0,Moderate Support
+STU-1995,Language (Portuguese),60.0,65.0,5,1,0,0,1,1,1,1,1,3,5,70.0,On Track
+STU-1996,Language (Portuguese),60.0,65.0,4,1,0,0,0,0,0,0,0,3,2,70.0,On Track
+STU-1997,Language (Portuguese),40.0,40.0,4,2,0,0,1,0,0,1,1,2,3,50.0,Moderate Support
+STU-1998,Language (Portuguese),55.0,60.0,0,3,0,0,0,0,0,1,1,2,4,65.0,Moderate Support
+STU-1999,Language (Portuguese),25.0,0.0,0,2,0,0,0,0,1,1,1,1,3,0.0,High Risk
+STU-2000,Language (Portuguese),45.0,50.0,2,2,1,0,0,0,0,0,0,3,4,50.0,Moderate Support
+STU-2001,Language (Portuguese),25.0,0.0,0,1,1,0,0,0,0,0,0,2,5,0.0,High Risk
+STU-2002,Language (Portuguese),90.0,90.0,0,4,0,0,0,0,0,1,1,2,2,90.0,On Track
+STU-2003,Language (Portuguese),55.0,55.0,5,2,0,0,0,0,1,1,1,2,3,60.0,Moderate Support
+STU-2004,Language (Portuguese),40.0,50.0,2,2,0,0,0,0,0,1,0,1,2,55.0,Moderate Support
+STU-2005,Language (Portuguese),55.0,55.0,0,2,0,0,1,0,0,0,0,2,1,60.0,Moderate Support
+STU-2006,Language (Portuguese),40.0,0.0,0,2,3,0,1,0,1,0,0,2,5,0.0,High Risk
+STU-2007,Language (Portuguese),70.0,70.0,5,3,0,0,0,0,0,1,1,2,2,75.0,On Track
+STU-2008,Language (Portuguese),50.0,55.0,4,2,1,0,1,1,1,1,1,2,5,55.0,Moderate Support
+STU-2009,Language (Portuguese),50.0,50.0,0,2,0,0,1,0,0,1,0,1,3,50.0,Moderate Support
+STU-2010,Language (Portuguese),60.0,60.0,2,2,0,0,1,1,1,1,1,2,3,60.0,Moderate Support
+STU-2011,Language (Portuguese),75.0,70.0,0,2,0,0,0,0,0,1,0,2,2,75.0,On Track
+STU-2012,Language (Portuguese),70.0,65.0,2,1,0,0,0,0,0,1,1,2,3,70.0,On Track
+STU-2013,Language (Portuguese),95.0,85.0,0,3,0,0,0,0,0,1,1,2,3,90.0,On Track
+STU-2014,Language (Portuguese),80.0,75.0,0,2,0,0,0,0,0,1,0,3,3,75.0,On Track
+STU-2015,Language (Portuguese),65.0,60.0,6,2,0,0,1,0,0,1,1,2,3,65.0,Moderate Support
+STU-2016,Language (Portuguese),75.0,70.0,4,2,0,0,1,0,1,1,1,1,3,75.0,On Track
+STU-2017,Language (Portuguese),65.0,65.0,0,2,0,0,0,0,0,1,0,2,2,65.0,Moderate Support
+STU-2018,Language (Portuguese),40.0,50.0,0,2,0,0,1,1,0,1,0,2,3,45.0,High Risk
+STU-2019,Language (Portuguese),75.0,80.0,0,3,0,0,0,0,0,1,1,2,2,80.0,On Track
+STU-2020,Language (Portuguese),40.0,40.0,0,1,1,0,1,0,0,1,1,3,2,45.0,High Risk
+STU-2021,Language (Portuguese),50.0,50.0,0,1,0,0,1,0,0,1,1,2,2,50.0,Moderate Support
+STU-2022,Language (Portuguese),35.0,25.0,0,2,0,0,1,0,0,1,1,3,2,0.0,High Risk
+STU-2023,Language (Portuguese),45.0,50.0,3,1,0,0,1,0,1,0,1,3,3,50.0,Moderate Support
+STU-2024,Language (Portuguese),50.0,55.0,8,3,0,0,0,0,1,1,0,1,4,60.0,Moderate Support
+STU-2025,Language (Portuguese),35.0,40.0,4,1,0,0,0,0,1,1,1,1,5,45.0,High Risk
+STU-2026,Language (Portuguese),75.0,85.0,0,3,0,0,0,0,0,1,1,2,4,85.0,On Track
+STU-2027,Language (Portuguese),50.0,55.0,4,3,0,0,0,0,0,1,1,4,3,60.0,Moderate Support
+STU-2028,Language (Portuguese),35.0,40.0,4,2,1,0,1,0,0,1,1,2,3,45.0,High Risk
+STU-2029,Language (Portuguese),65.0,70.0,1,2,0,0,0,0,1,1,1,1,4,70.0,On Track
+STU-2030,Language (Portuguese),80.0,80.0,1,2,0,0,0,0,0,1,1,1,1,80.0,On Track
+STU-2031,Language (Portuguese),40.0,45.0,10,2,0,0,1,0,1,1,1,1,5,45.0,High Risk
+STU-2032,Language (Portuguese),85.0,90.0,4,2,0,0,0,0,1,1,1,1,2,95.0,On Track
+STU-2033,Language (Portuguese),35.0,35.0,0,1,0,0,0,0,1,1,1,2,4,0.0,High Risk
+STU-2034,Language (Portuguese),70.0,75.0,4,2,0,0,0,0,1,1,1,2,4,80.0,On Track
+STU-2035,Language (Portuguese),25.0,40.0,0,1,1,0,0,0,0,1,0,2,3,0.0,High Risk
+STU-2036,Language (Portuguese),35.0,35.0,0,1,1,0,0,1,0,1,0,2,4,0.0,High Risk
+STU-2037,Language (Portuguese),70.0,85.0,0,3,0,0,0,0,0,1,0,2,3,75.0,On Track
+STU-2038,Language (Portuguese),30.0,45.0,0,2,0,0,0,0,0,1,1,2,5,55.0,Moderate Support
+STU-2039,Language (Portuguese),35.0,45.0,4,1,0,0,1,0,1,1,1,3,4,50.0,Moderate Support
+STU-2040,Language (Portuguese),50.0,55.0,4,3,1,0,0,0,1,1,1,1,4,50.0,Moderate Support
+STU-2041,Language (Portuguese),75.0,75.0,4,2,0,0,1,0,0,1,1,1,3,80.0,On Track
+STU-2042,Language (Portuguese),55.0,60.0,6,2,0,0,0,0,1,1,0,2,1,45.0,High Risk
+STU-2043,Language (Portuguese),50.0,50.0,6,1,0,0,0,0,0,1,1,2,4,50.0,Moderate Support
+STU-2044,Language (Portuguese),50.0,55.0,4,1,0,0,0,0,0,1,1,3,4,55.0,Moderate Support
